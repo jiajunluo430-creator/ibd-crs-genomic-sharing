@@ -1,0 +1,68 @@
+compartment	celltype	contrast	test_group	reference_group	same_anatomical_site	evidence_role	n_test_samples	n_reference_samples	n_expressed_genes
+epithelial	Basal cells	CRSwNP_Eth_vs_Control	CRSwNP_Eth	Control	True	primary_same_site_disease	3	4	5826
+epithelial	Basal cells	CRSsNP_Eth_vs_Control	CRSsNP_Eth	Control	True	primary_same_site_disease	4	4	6597
+epithelial	Basal cells	CRSwNP_NP_vs_Control	CRSwNP_NP	Control	False	secondary_site_confounded	4	4	7402
+epithelial	Basal cells	CRSwNP_Eth_vs_CRSsNP_Eth	CRSwNP_Eth	CRSsNP_Eth	True	primary_same_site_subtype	3	4	6669
+epithelial	Ciliated cells	CRSsNP_Eth_vs_Control	CRSsNP_Eth	Control	True	primary_same_site_disease	4	5	12464
+epithelial	Ciliated cells	CRSwNP_NP_vs_Control	CRSwNP_NP	Control	False	secondary_site_confounded	5	5	10015
+epithelial	FOXJ1low Ciliated cells	CRSsNP_Eth_vs_Control	CRSsNP_Eth	Control	True	primary_same_site_disease	4	3	2231
+epithelial	Goblet cells	CRSsNP_Eth_vs_Control	CRSsNP_Eth	Control	True	primary_same_site_disease	4	4	7605
+epithelial	Goblet cells	CRSwNP_NP_vs_Control	CRSwNP_NP	Control	False	secondary_site_confounded	5	4	7470
+epithelial	Secretory cells	CRSwNP_Eth_vs_Control	CRSwNP_Eth	Control	True	primary_same_site_disease	4	5	9112
+epithelial	Secretory cells	CRSsNP_Eth_vs_Control	CRSsNP_Eth	Control	True	primary_same_site_disease	5	5	11074
+epithelial	Secretory cells	CRSwNP_NP_vs_Control	CRSwNP_NP	Control	False	secondary_site_confounded	6	5	10382
+epithelial	Secretory cells	CRSwNP_Eth_vs_CRSsNP_Eth	CRSwNP_Eth	CRSsNP_Eth	True	primary_same_site_subtype	4	5	11171
+epithelial	Serous cells	CRSwNP_Eth_vs_Control	CRSwNP_Eth	Control	True	primary_same_site_disease	4	5	4667
+epithelial	Serous cells	CRSsNP_Eth_vs_Control	CRSsNP_Eth	Control	True	primary_same_site_disease	4	5	6869
+epithelial	Serous cells	CRSwNP_NP_vs_Control	CRSwNP_NP	Control	False	secondary_site_confounded	4	5	4419
+epithelial	Serous cells	CRSwNP_Eth_vs_CRSsNP_Eth	CRSwNP_Eth	CRSsNP_Eth	True	primary_same_site_subtype	4	4	5446
+epithelial	Suprabasal cells	CRSsNP_Eth_vs_Control	CRSsNP_Eth	Control	True	primary_same_site_disease	4	4	7638
+epithelial	Suprabasal cells	CRSwNP_NP_vs_Control	CRSwNP_NP	Control	False	secondary_site_confounded	6	4	7952
+immune	Bmem_CD27	CRSwNP_Eth_vs_Control	CRSwNP_Eth	Control	True	primary_same_site_disease	3	3	1250
+immune	Bmem_CD27	CRSsNP_Eth_vs_Control	CRSsNP_Eth	Control	True	primary_same_site_disease	3	3	2588
+immune	Bmem_CD27	CRSwNP_NP_vs_Control	CRSwNP_NP	Control	False	secondary_site_confounded	6	3	1874
+immune	Bmem_CD27	CRSwNP_Eth_vs_CRSsNP_Eth	CRSwNP_Eth	CRSsNP_Eth	True	primary_same_site_subtype	3	3	2860
+immune	CD4_CTL_GZMA	CRSsNP_Eth_vs_Control	CRSsNP_Eth	Control	True	primary_same_site_disease	4	4	1256
+immune	CD4_CTL_GZMA	CRSwNP_NP_vs_Control	CRSwNP_NP	Control	False	secondary_site_confounded	6	4	1007
+immune	CD4_Tcm_IL7R	CRSwNP_Eth_vs_Control	CRSwNP_Eth	Control	True	primary_same_site_disease	3	5	1265
+immune	CD4_Tcm_IL7R	CRSsNP_Eth_vs_Control	CRSsNP_Eth	Control	True	primary_same_site_disease	4	5	1277
+immune	CD4_Tcm_IL7R	CRSwNP_NP_vs_Control	CRSwNP_NP	Control	False	secondary_site_confounded	6	5	1296
+immune	CD4_Tcm_IL7R	CRSwNP_Eth_vs_CRSsNP_Eth	CRSwNP_Eth	CRSsNP_Eth	True	primary_same_site_subtype	3	4	2169
+immune	CD4_Tn_SELL	CRSwNP_Eth_vs_Control	CRSwNP_Eth	Control	True	primary_same_site_disease	3	5	1467
+immune	CD4_Tn_SELL	CRSsNP_Eth_vs_Control	CRSsNP_Eth	Control	True	primary_same_site_disease	5	5	1631
+immune	CD4_Tn_SELL	CRSwNP_NP_vs_Control	CRSwNP_NP	Control	False	secondary_site_confounded	6	5	1363
+immune	CD4_Tn_SELL	CRSwNP_Eth_vs_CRSsNP_Eth	CRSwNP_Eth	CRSsNP_Eth	True	primary_same_site_subtype	3	5	1924
+immune	CD8_Tact_CD69	CRSsNP_Eth_vs_Control	CRSsNP_Eth	Control	True	primary_same_site_disease	5	5	873
+immune	CD8_Tact_CD69	CRSwNP_NP_vs_Control	CRSwNP_NP	Control	False	secondary_site_confounded	6	5	709
+immune	CD8_Tem_GZMK	CRSwNP_Eth_vs_Control	CRSwNP_Eth	Control	True	primary_same_site_disease	3	5	1247
+immune	CD8_Tem_GZMK	CRSsNP_Eth_vs_Control	CRSsNP_Eth	Control	True	primary_same_site_disease	5	5	990
+immune	CD8_Tem_GZMK	CRSwNP_NP_vs_Control	CRSwNP_NP	Control	False	secondary_site_confounded	6	5	1655
+immune	CD8_Tem_GZMK	CRSwNP_Eth_vs_CRSsNP_Eth	CRSwNP_Eth	CRSsNP_Eth	True	primary_same_site_subtype	3	5	1608
+immune	CD8_Temra_GNLY	CRSsNP_Eth_vs_Control	CRSsNP_Eth	Control	True	primary_same_site_disease	4	4	1227
+immune	CD8_Temra_GNLY	CRSwNP_NP_vs_Control	CRSwNP_NP	Control	False	secondary_site_confounded	6	4	1553
+immune	CD8_Tn_SELL	CRSsNP_Eth_vs_Control	CRSsNP_Eth	Control	True	primary_same_site_disease	3	5	850
+immune	CD8_Tn_SELL	CRSwNP_NP_vs_Control	CRSwNP_NP	Control	False	secondary_site_confounded	5	5	571
+immune	CD8_Trm_ITGA1	CRSwNP_Eth_vs_Control	CRSwNP_Eth	Control	True	primary_same_site_disease	4	5	3852
+immune	CD8_Trm_ITGA1	CRSsNP_Eth_vs_Control	CRSsNP_Eth	Control	True	primary_same_site_disease	5	5	5126
+immune	CD8_Trm_ITGA1	CRSwNP_NP_vs_Control	CRSwNP_NP	Control	False	secondary_site_confounded	6	5	4133
+immune	CD8_Trm_ITGA1	CRSwNP_Eth_vs_CRSsNP_Eth	CRSwNP_Eth	CRSsNP_Eth	True	primary_same_site_subtype	4	5	5877
+immune	DC2_CD1C	CRSwNP_NP_vs_Control	CRSwNP_NP	Control	False	secondary_site_confounded	6	3	2651
+immune	gdT_TRDC	CRSwNP_NP_vs_Control	CRSwNP_NP	Control	False	secondary_site_confounded	3	3	775
+immune	Mono_CD14	CRSwNP_Eth_vs_Control	CRSwNP_Eth	Control	True	primary_same_site_disease	3	5	5709
+immune	Mono_CD14	CRSsNP_Eth_vs_Control	CRSsNP_Eth	Control	True	primary_same_site_disease	5	5	3359
+immune	Mono_CD14	CRSwNP_NP_vs_Control	CRSwNP_NP	Control	False	secondary_site_confounded	5	5	2375
+immune	Mono_CD14	CRSwNP_Eth_vs_CRSsNP_Eth	CRSwNP_Eth	CRSsNP_Eth	True	primary_same_site_subtype	3	5	5392
+immune	Mono_CD16	CRSsNP_Eth_vs_Control	CRSsNP_Eth	Control	True	primary_same_site_disease	4	5	2677
+immune	Mono_CD16	CRSwNP_NP_vs_Control	CRSwNP_NP	Control	False	secondary_site_confounded	3	5	2771
+immune	Neutrophil	CRSsNP_Eth_vs_Control	CRSsNP_Eth	Control	True	primary_same_site_disease	5	5	732
+immune	Neutrophil	CRSwNP_NP_vs_Control	CRSwNP_NP	Control	False	secondary_site_confounded	3	5	628
+immune	NK_act_CD16	CRSwNP_Eth_vs_Control	CRSwNP_Eth	Control	True	primary_same_site_disease	3	5	1657
+immune	NK_act_CD16	CRSsNP_Eth_vs_Control	CRSsNP_Eth	Control	True	primary_same_site_disease	5	5	1184
+immune	NK_act_CD16	CRSwNP_NP_vs_Control	CRSwNP_NP	Control	False	secondary_site_confounded	6	5	1573
+immune	NK_act_CD16	CRSwNP_Eth_vs_CRSsNP_Eth	CRSwNP_Eth	CRSsNP_Eth	True	primary_same_site_subtype	3	5	1695
+immune	NK_rest_CD160	CRSwNP_NP_vs_Control	CRSwNP_NP	Control	False	secondary_site_confounded	4	4	582
+immune	pDC	CRSwNP_NP_vs_Control	CRSwNP_NP	Control	False	secondary_site_confounded	4	3	2707
+immune	Plasmablast	CRSwNP_Eth_vs_Control	CRSwNP_Eth	Control	True	primary_same_site_disease	3	5	1339
+immune	Plasmablast	CRSsNP_Eth_vs_Control	CRSsNP_Eth	Control	True	primary_same_site_disease	4	5	1372
+immune	Plasmablast	CRSwNP_NP_vs_Control	CRSwNP_NP	Control	False	secondary_site_confounded	6	5	2380
+immune	Plasmablast	CRSwNP_Eth_vs_CRSsNP_Eth	CRSwNP_Eth	CRSsNP_Eth	True	primary_same_site_subtype	3	4	1582

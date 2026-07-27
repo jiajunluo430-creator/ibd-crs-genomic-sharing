@@ -1,0 +1,3 @@
+analysis_family	planned_rows	overlap_bivar_completed	overlap_direction_concordant	conditional_completed	conditional_fdr_significant	all_triad_local_h2_p_lt_0_05	lava_version	sample_overlap_source	status
+candidate_targeted_secondary_family	10	10	10	8	0	10	0.1.5	LDSC intercept matrix standardized by LAVA cov2cor	PASS
+genomewide_discovery_selected_rows	5	5	5	5	3	5	0.1.5	LDSC intercept matrix standardized by LAVA cov2cor	PASS

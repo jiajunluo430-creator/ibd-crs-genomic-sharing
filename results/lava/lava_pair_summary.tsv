@@ -1,0 +1,7 @@
+pair_id	phenotype_1	phenotype_2	standard_loci	processed_loci	nominal_filter_bivariate_tests	strict_1e4_filter_tests	strict_subset_bh_significant	strict_subset_bonferroni_significant	bh_significant_core_family	bonferroni_significant_core_family	minimum_bivariate_p	rho_at_minimum_p
+IBD__CRS_FINNGEN	IBD	CRS_FINNGEN	2495	1604	426	22	2	0	0	0	0.000653241	0.73235
+CD__CRS_FINNGEN	CD	CRS_FINNGEN	2495	1569	372	16	1	0	0	0	0.000558532	0.729678
+UC__CRS_FINNGEN	UC	CRS_FINNGEN	2495	1483	325	12	1	0	0	0	0.000832706	0.902989
+IBD__CRSWNP_META	IBD	CRSWNP_META	2495	1505	316	29	4	4	2	2	1.03243e-06	-0.781625
+CD__CRSWNP_META	CD	CRSWNP_META	2495	1469	276	22	4	3	3	2	4.95922e-10	-0.569267
+UC__CRSWNP_META	UC	CRSWNP_META	2495	1393	265	16	1	0	0	0	0.000241771	0.905522

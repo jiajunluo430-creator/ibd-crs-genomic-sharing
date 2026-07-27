@@ -1,0 +1,181 @@
+{
+  "generated_at_utc": "2026-07-27 00:51:21 UTC",
+  "project_root": "F:/DATA/TCGA_SC_ST_PROJECT/IBD_CRS_QDP",
+  "n_resamples": 1000,
+  "random_seed": 20260726,
+  "gene_set_methods": {
+    "limma_version": "3.66.0",
+    "primary": "Directional fry self-contained sample-level rotation test for recurrence of a source-defined signature",
+    "competitive_sensitivity": "camera competitive test for shift beyond the transcriptome-wide background",
+    "camera_intergene_correlation": "estimated separately for each set with inter.gene.cor=NA and allow.neg.cor=TRUE",
+    "minimum_tested_genes": 3,
+    "multiplicity": "BH within modality, signature definition, and disease-state families; each size-matched resample has its own family."
+  },
+  "signature_definitions": {
+    "strict": "IBDverse q<0.05 and |log2FC|>=0.25; same direction in at least two cell types and no significant opposing cell type",
+    "relaxed": "Sensitivity signature using the same thresholds but at least one concordant cell type and no significant opposing cell type",
+    "psoriasis_control": "Paired GSE13355 PP versus PN genes at BH q<0.05 and |log2FC|>=0.25; top direction-specific genes matched to the strict active epithelial signature sizes"
+  },
+  "gse13355": {
+    "source": "NCBI_GEO_GSE13355_series_matrix",
+    "comparison": "58 paired psoriasis PP versus PN samples",
+    "n_complete_pairs": 58,
+    "sha256": "087043C4A620828D65F3055840BE9DE25BD31306D5CAF018AE28CE5D18DE6194"
+  },
+  "n_gene_set_results": 84527,
+  "n_main_gene_set_results": 950,
+  "n_resampled_fry_results": 83577,
+  "n_gene_set_failures": 0,
+  "strict_counts_by_modality": [
+    {
+      "ibd_state": "inflamed_CD",
+      "modality": "nasal_bulk",
+      "n_tests": 16,
+      "n_pass": 1,
+      "pass_fraction": 0.0625
+    },
+    {
+      "ibd_state": "inflamed_CD",
+      "modality": "nasal_single_cell_pseudobulk",
+      "n_tests": 86,
+      "n_pass": 0,
+      "pass_fraction": 0
+    },
+    {
+      "ibd_state": "uninflamed_CD",
+      "modality": "nasal_bulk",
+      "n_tests": 16,
+      "n_pass": 0,
+      "pass_fraction": 0
+    },
+    {
+      "ibd_state": "uninflamed_CD",
+      "modality": "nasal_single_cell_pseudobulk",
+      "n_tests": 59,
+      "n_pass": 0,
+      "pass_fraction": 0
+    }
+  ],
+  "strict_overall": [
+    {
+      "ibd_state": "inflamed_CD",
+      "n_tests": 102,
+      "n_pass": 1,
+      "pass_fraction": 0.0098
+    },
+    {
+      "ibd_state": "uninflamed_CD",
+      "n_tests": 75,
+      "n_pass": 0,
+      "pass_fraction": 0
+    }
+  ],
+  "strict_fisher_p": 1,
+  "camera_strict_counts_by_modality": [
+    {
+      "ibd_state": "inflamed_CD",
+      "modality": "nasal_bulk",
+      "n_tests": 16,
+      "n_pass": 0,
+      "pass_fraction": 0
+    },
+    {
+      "ibd_state": "inflamed_CD",
+      "modality": "nasal_single_cell_pseudobulk",
+      "n_tests": 86,
+      "n_pass": 0,
+      "pass_fraction": 0
+    },
+    {
+      "ibd_state": "uninflamed_CD",
+      "modality": "nasal_bulk",
+      "n_tests": 16,
+      "n_pass": 0,
+      "pass_fraction": 0
+    },
+    {
+      "ibd_state": "uninflamed_CD",
+      "modality": "nasal_single_cell_pseudobulk",
+      "n_tests": 59,
+      "n_pass": 0,
+      "pass_fraction": 0
+    }
+  ],
+  "camera_strict_overall": [
+    {
+      "ibd_state": "inflamed_CD",
+      "n_tests": 102,
+      "n_pass": 0,
+      "pass_fraction": 0
+    },
+    {
+      "ibd_state": "uninflamed_CD",
+      "n_tests": 75,
+      "n_pass": 0,
+      "pass_fraction": 0
+    }
+  ],
+  "camera_strict_fisher_p": 1,
+  "resample_quantiles": [
+    {
+      "modality": "nasal_bulk",
+      "n_resamples": 1000,
+      "median_n_tests": 16,
+      "median_n_pass": 1,
+      "q025_n_pass": 0,
+      "q975_n_pass": 2,
+      "median_pass_fraction": 0.0625,
+      "q025_pass_fraction": 0,
+      "q975_pass_fraction": 0.125,
+      "proportion_resamples_with_any_pass": 0.537
+    },
+    {
+      "modality": "nasal_single_cell_pseudobulk",
+      "n_resamples": 1000,
+      "median_n_tests": 68,
+      "median_n_pass": 0,
+      "q025_n_pass": 0,
+      "q975_n_pass": 1,
+      "median_pass_fraction": 0,
+      "q025_pass_fraction": 0,
+      "q975_pass_fraction": 0.0132,
+      "proportion_resamples_with_any_pass": 0.031
+    },
+    {
+      "modality": "all_modalities",
+      "n_resamples": 1000,
+      "median_n_tests": 84,
+      "median_n_pass": 1,
+      "q025_n_pass": 0,
+      "q975_n_pass": 2,
+      "median_pass_fraction": 0.0103,
+      "q025_pass_fraction": 0,
+      "q975_pass_fraction": 0.0303,
+      "proportion_resamples_with_any_pass": 0.548
+    }
+  ],
+  "paired_resampling_summary": [
+    {
+      "n_resamples": 1000,
+      "median_n_pairs": 74,
+      "median_active_pass": 1,
+      "q025_active_pass": 0,
+      "q975_active_pass": 2,
+      "median_uninflamed_pass": 0,
+      "median_active_only": 1,
+      "median_uninflamed_only": 0,
+      "median_exact_mcnemar_p": 1,
+      "proportion_exact_mcnemar_p_lt_0_05": 0
+    }
+  ],
+  "output_files": {
+    "gene_set_all": "results/revision_correlation_aware_gene_set_results.tsv.gz",
+    "gene_set_main": "tables/Table_S13_correlation_aware_transcriptomic_robustness.tsv",
+    "size_matched": "tables/Table_S14_size_matched_signature_resampling.tsv",
+    "comparison": "results/revision_active_uninflamed_comparison.tsv",
+    "psoriasis_de": "results/psoriasis_GSE13355_PP_vs_PN_paired_de.tsv.gz",
+    "psoriasis_signature": "results/non_gut_psoriasis_signature_membership.tsv",
+    "relaxed_signature": "results/ibdverse_relaxed_signature_membership.tsv"
+  },
+  "inference_boundary": "The primary fry analysis produced one strict active-CD pass and the competitive camera analysis produced none; activity specificity was not supported by the formal or size-matched comparisons. The original fgsea screen is exploratory and does not establish a CD-specific gut-nose state, causal mediation, cell migration, or organ-to-organ signalling."
+}

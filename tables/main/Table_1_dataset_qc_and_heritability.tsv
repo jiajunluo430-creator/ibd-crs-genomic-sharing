@@ -1,0 +1,10 @@
+dataset_id	phenotype	role	ancestry	n_cases	n_controls	n_ldsc_snps	h2_observed	h2_se	h2_z	intercept	h2_z_ge_4	evidence_use
+IBD_GCST004131	IBD	core_ibd	European	25042	34915	1036814	0.309	0.027	11.444444444444445	1.1539	True	primary_global
+CD_GCST004132	CD	core_ibd_subtype	European	12194	28072	1037376	0.5013	0.0535	9.370093457943923	1.1218	True	primary_global
+UC_GCST004133	UC	core_ibd_subtype	European	12366	33609	1037302	0.3189	0.0313	10.188498402555911	1.0979	True	primary_global
+CRS_FINNGEN_R12_J10_CHRONSINUSITIS	CRS	core_crs	European_Finnish	22099	371520	1070871	0.131	0.012	10.916666666666666	1.0732	True	primary_global
+CRSWNP_META_GCST90652531	CRSwNP	core_crswnp	European_Finnish_British	9626	685602	1018332	0.2997	0.0359	8.348189415041784	1.0552	True	primary_global
+CRSWNP_FINNGEN_R12_J10_NASALPOLYP	CRSwNP_proxy	finngen_source_validation	European_Finnish	8496	371520	1070871	0.3337	0.0383	8.712793733681462	1.0788	True	primary_global
+CRSSNP_META_GCST90652532	CRSsNP	secondary_subtype	European_Finnish_British	15448	685602	1004078	0.089	0.0109	8.1651376146789	1.0374	True	primary_global
+CRS_UKB_GCST90018823	CRS	ukb_source_validation	European_British	7529	444966	1074728	0.0498	0.0162	3.074074074074074	1.0212	False	exploratory_global_only
+ASTHMA_META_GCST90652530	asthma	comparator_atopy	European_Finnish_British	71481	685602	1004097	0.1079	0.0065	16.6	1.1523	True	primary_global

@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+message: "If you use these materials, please cite this repository and the associated article when available."
+title: "IBD–CRS genomic sharing: reproducibility materials"
+type: software
+version: 1.0.0
+date-released: 2026-07-27
+repository-code: "https://github.com/jiajunluo430-creator/ibd-crs-genomic-sharing"
+authors:
+  - family-names: Luo
+    given-names: Jiajun
+  - family-names: Chen
+    given-names: Qinglong
+  - family-names: Liu
+    given-names: Jing
+  - family-names: Lu
+    given-names: Fanghui
+    email: lufh@cqmu.edu.cn
+  - family-names: Liang
+    given-names: Xiaolong
+    email: 204951@hospital.cqmu.edu.cn
+keywords:
+  - inflammatory bowel disease
+  - chronic rhinosinusitis
+  - nasal polyps
+  - genetic correlation
+  - colocalization
+  - transcriptomics
+  - single-cell genomics

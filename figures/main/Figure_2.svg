@@ -1,0 +1,1271 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg" width="1065.6pt" height="619.2pt" viewBox="0 0 1065.6 619.2" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-07-27T14:10:39.689677</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.0, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 619.2  L 1065.6 619.2  L 1065.6 0  L 0 0  z " style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 122.544 262.771381  L 483.337701 262.771381  L 483.337701 46.44  L 122.544 46.44  z " style="fill: #ffffff"/>
+   </g>
+   <g id="matplotlib.axis_1">
+    <g id="xtick_1">
+     </g>
+    <g id="xtick_2">
+     </g>
+    <g id="xtick_3">
+     </g>
+    <g id="xtick_4">
+     </g>
+    <g id="xtick_5">
+     </g>
+    <g id="xtick_6">
+     </g>
+    </g>
+   <g id="matplotlib.axis_2">
+    <g id="ytick_1">
+     </g>
+    <g id="ytick_2">
+     </g>
+    <g id="ytick_3">
+     </g>
+    <g id="ytick_4">
+     </g>
+    <g id="ytick_5">
+     </g>
+    <g id="ytick_6">
+     </g>
+   </g>
+   </g>
+  <g id="axes_2">
+   <g id="patch_3">
+    <path d="M 678.166299 262.771381  L 1038.96 262.771381  L 1038.96 46.44  L 678.166299 46.44  z " style="fill: #ffffff"/>
+   </g>
+   <g id="matplotlib.axis_3">
+    <g id="xtick_7">
+     </g>
+    <g id="xtick_8">
+     </g>
+    <g id="xtick_9">
+     </g>
+    <g id="xtick_10">
+     </g>
+    <g id="xtick_11">
+     </g>
+    <g id="xtick_12">
+     </g>
+    <g id="xtick_13">
+     </g>
+    </g>
+   <g id="matplotlib.axis_4">
+    <g id="ytick_7">
+     </g>
+    <g id="ytick_8">
+     </g>
+    <g id="ytick_9">
+     </g>
+    <g id="ytick_10">
+     </g>
+    <g id="ytick_11">
+     </g>
+    <g id="ytick_12">
+     </g>
+    <g id="ytick_13">
+     </g>
+    <g id="ytick_14">
+     </g>
+    <g id="ytick_15">
+     </g>
+   </g>
+   </g>
+  <g id="axes_3">
+   <g id="patch_4">
+    <path d="M 122.544 563.472  L 483.337701 563.472  L 483.337701 347.140619  L 122.544 347.140619  z " style="fill: #ffffff"/>
+   </g>
+   <g id="matplotlib.axis_5">
+    <g id="xtick_14">
+     </g>
+    <g id="xtick_15">
+     </g>
+    <g id="xtick_16">
+     </g>
+    <g id="xtick_17">
+     </g>
+    <g id="xtick_18">
+     </g>
+    <g id="xtick_19">
+     </g>
+    <g id="xtick_20">
+     </g>
+    <g id="xtick_21">
+     </g>
+    <g id="xtick_22">
+     </g>
+    </g>
+   <g id="matplotlib.axis_6">
+    <g id="ytick_16">
+     </g>
+    <g id="ytick_17">
+     </g>
+    <g id="ytick_18">
+     </g>
+    <g id="ytick_19">
+     </g>
+    <g id="ytick_20">
+     </g>
+   </g>
+   </g>
+  <g id="axes_4">
+   <g id="patch_5">
+    <path d="M 678.166299 563.472  L 1038.96 563.472  L 1038.96 347.140619  L 678.166299 347.140619  z " style="fill: #ffffff"/>
+   </g>
+   <g id="matplotlib.axis_7">
+    <g id="xtick_23">
+     </g>
+    <g id="xtick_24">
+     </g>
+    <g id="xtick_25">
+     </g>
+    <g id="xtick_26">
+     </g>
+    <g id="xtick_27">
+     </g>
+    </g>
+   <g id="matplotlib.axis_8">
+    <g id="ytick_21">
+     </g>
+    <g id="ytick_22">
+     </g>
+    <g id="ytick_23">
+     </g>
+    <g id="ytick_24">
+     </g>
+    <g id="ytick_25">
+     </g>
+   </g>
+   </g>
+ </g>
+ <defs>
+  <clipPath id="pf843f26270">
+   <rect x="122.544" y="46.44" width="360.793701" height="216.331381"/>
+  </clipPath>
+  <clipPath id="p6ec6e90ef6">
+   <rect x="678.166299" y="46.44" width="360.793701" height="216.331381"/>
+  </clipPath>
+  <clipPath id="p6896efe445">
+   <rect x="122.544" y="347.140619" width="360.793701" height="216.331381"/>
+  </clipPath>
+  <clipPath id="p14b031f8b1">
+   <rect x="678.166299" y="347.140619" width="360.793701" height="216.331381"/>
+  </clipPath>
+ </defs>
+<g id="panel_A"><g id="panel_A_axis"><g id="sem__A__axis__axis_0_guide_1">
+      <path d="M 152.610142 262.771381  L 152.610142 46.44  " clip-path="url(#pf843f26270)" style="fill: none; stroke: #dce3e8; stroke-width: 0.6; stroke-linecap: square"/>
+     </g>
+     <g id="sem__A__axis__axis_0_guide_16">
+      <defs>
+       <path id="m3b8f5aa6ca" d="M 0 0  L 0 3.5  " style="stroke: #000000; stroke-width: 0.8"/>
+      </defs>
+      <g>
+       <use xlink:href="#m3b8f5aa6ca" x="152.610142" y="262.771381" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="sem__A__axis__axis_0_guide_2">
+      <path d="M 212.742425 262.771381  L 212.742425 46.44  " clip-path="url(#pf843f26270)" style="fill: none; stroke: #dce3e8; stroke-width: 0.6; stroke-linecap: square"/>
+     </g>
+     <g id="sem__A__axis__axis_0_guide_18">
+      <g>
+       <use xlink:href="#m3b8f5aa6ca" x="212.742425" y="262.771381" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="sem__A__axis__axis_0_guide_3">
+      <path d="M 272.874709 262.771381  L 272.874709 46.44  " clip-path="url(#pf843f26270)" style="fill: none; stroke: #dce3e8; stroke-width: 0.6; stroke-linecap: square"/>
+     </g>
+     <g id="sem__A__axis__axis_0_guide_20">
+      <g>
+       <use xlink:href="#m3b8f5aa6ca" x="272.874709" y="262.771381" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="sem__A__axis__axis_0_guide_4">
+      <path d="M 333.006992 262.771381  L 333.006992 46.44  " clip-path="url(#pf843f26270)" style="fill: none; stroke: #dce3e8; stroke-width: 0.6; stroke-linecap: square"/>
+     </g>
+     <g id="sem__A__axis__axis_0_guide_22">
+      <g>
+       <use xlink:href="#m3b8f5aa6ca" x="333.006992" y="262.771381" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="sem__A__axis__axis_0_guide_5">
+      <path d="M 393.139276 262.771381  L 393.139276 46.44  " clip-path="url(#pf843f26270)" style="fill: none; stroke: #dce3e8; stroke-width: 0.6; stroke-linecap: square"/>
+     </g>
+     <g id="sem__A__axis__axis_0_guide_24">
+      <g>
+       <use xlink:href="#m3b8f5aa6ca" x="393.139276" y="262.771381" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="sem__A__axis__axis_0_guide_6">
+      <path d="M 453.271559 262.771381  L 453.271559 46.44  " clip-path="url(#pf843f26270)" style="fill: none; stroke: #dce3e8; stroke-width: 0.6; stroke-linecap: square"/>
+     </g>
+     <g id="sem__A__axis__axis_0_guide_26">
+      <g>
+       <use xlink:href="#m3b8f5aa6ca" x="453.271559" y="262.771381" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="sem__A__axis__axis_0_guide_30">
+      <defs>
+       <path id="m1df99ea49f" d="M 0 0  L -3.5 0  " style="stroke: #000000; stroke-width: 0.8"/>
+      </defs>
+      <g>
+       <use xlink:href="#m1df99ea49f" x="122.544" y="70.101245" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="sem__A__axis__axis_0_guide_32">
+      <g>
+       <use xlink:href="#m1df99ea49f" x="122.544" y="103.903023" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="sem__A__axis__axis_0_guide_34">
+      <g>
+       <use xlink:href="#m1df99ea49f" x="122.544" y="137.704801" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="sem__A__axis__axis_0_guide_36">
+      <g>
+       <use xlink:href="#m1df99ea49f" x="122.544" y="171.506579" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="sem__A__axis__axis_0_guide_38">
+      <g>
+       <use xlink:href="#m1df99ea49f" x="122.544" y="205.308358" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="sem__A__axis__axis_0_guide_40">
+      <g>
+       <use xlink:href="#m1df99ea49f" x="122.544" y="239.110136" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="sem__A__axis__axis_0_spine_left">
+    <path d="M 122.544 262.771381  L 122.544 46.44  " style="fill: none; stroke: #000000; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="sem__A__axis__axis_0_spine_bottom">
+    <path d="M 122.544 262.771381  L 483.337701 262.771381  " style="fill: none; stroke: #000000; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   </g><g id="panel_A_data"><g id="sem__A__data__axis_0_patch_0">
+    <path d="M 122.544 84.636009  L 483.337701 84.636009  L 483.337701 55.56648  L 122.544 55.56648  z " clip-path="url(#pf843f26270)" style="fill: #f5f8fa; stroke: #f5f8fa; stroke-linejoin: miter"/>
+   </g>
+   <g id="sem__A__data__axis_0_patch_1">
+    <path d="M 122.544 152.239566  L 483.337701 152.239566  L 483.337701 123.170037  L 122.544 123.170037  z " clip-path="url(#pf843f26270)" style="fill: #f5f8fa; stroke: #f5f8fa; stroke-linejoin: miter"/>
+   </g>
+   <g id="sem__A__data__axis_0_patch_2">
+    <path d="M 122.544 219.843122  L 483.337701 219.843122  L 483.337701 190.773593  L 122.544 190.773593  z " clip-path="url(#pf843f26270)" style="fill: #f5f8fa; stroke: #f5f8fa; stroke-linejoin: miter"/>
+   </g>
+   <g id="sem__A__data__axis_0_line_18">
+    <path d="M 272.874709 262.771381  L 272.874709 46.44  " clip-path="url(#pf843f26270)" style="fill: none; stroke-dasharray: 2.7,1.8; stroke-dashoffset: 0; stroke: #5e6b73; stroke-width: 0.9"/>
+   </g>
+   <g id="sem__A__data__axis_0_collection_0">
+    <path d="M 245.750238 70.101245  L 363.138077 70.101245  " clip-path="url(#pf843f26270)" style="fill: none; stroke: #2c7fb8; stroke-width: 1.4"/>
+   </g>
+   <g id="sem__A__data__axis_0_line_1">
+    <defs>
+     <path id="m9a08fb7b5b" d="M 0 2.5  L 0 -2.5  " style="stroke: #2c7fb8"/>
+    </defs>
+    <g clip-path="url(#pf843f26270)">
+     <use xlink:href="#m9a08fb7b5b" x="245.750238" y="70.101245" style="fill: #2c7fb8; stroke: #2c7fb8"/>
+    </g>
+   </g>
+   <g id="sem__A__data__axis_0_line_2">
+    <g clip-path="url(#pf843f26270)">
+     <use xlink:href="#m9a08fb7b5b" x="363.138077" y="70.101245" style="fill: #2c7fb8; stroke: #2c7fb8"/>
+    </g>
+   </g>
+   <g id="sem__A__data__axis_0_collection_1">
+    <path d="M 215.583074 103.903023  L 340.749625 103.903023  " clip-path="url(#pf843f26270)" style="fill: none; stroke: #2c7fb8; stroke-width: 1.4"/>
+   </g>
+   <g id="sem__A__data__axis_0_line_4">
+    <g clip-path="url(#pf843f26270)">
+     <use xlink:href="#m9a08fb7b5b" x="215.583074" y="103.903023" style="fill: #2c7fb8; stroke: #2c7fb8"/>
+    </g>
+   </g>
+   <g id="sem__A__data__axis_0_line_5">
+    <g clip-path="url(#pf843f26270)">
+     <use xlink:href="#m9a08fb7b5b" x="340.749625" y="103.903023" style="fill: #2c7fb8; stroke: #2c7fb8"/>
+    </g>
+   </g>
+   <g id="sem__A__data__axis_0_collection_2">
+    <path d="M 239.816385 137.704801  L 364.982935 137.704801  " clip-path="url(#pf843f26270)" style="fill: none; stroke: #2c7fb8; stroke-width: 1.4"/>
+   </g>
+   <g id="sem__A__data__axis_0_line_7">
+    <g clip-path="url(#pf843f26270)">
+     <use xlink:href="#m9a08fb7b5b" x="239.816385" y="137.704801" style="fill: #2c7fb8; stroke: #2c7fb8"/>
+    </g>
+   </g>
+   <g id="sem__A__data__axis_0_line_8">
+    <g clip-path="url(#pf843f26270)">
+     <use xlink:href="#m9a08fb7b5b" x="364.982935" y="137.704801" style="fill: #2c7fb8; stroke: #2c7fb8"/>
+    </g>
+   </g>
+   <g id="sem__A__data__axis_0_collection_3">
+    <path d="M 203.118855 171.506579  L 350.20723 171.506579  " clip-path="url(#pf843f26270)" style="fill: none; stroke: #d95f0e; stroke-width: 1.4"/>
+   </g>
+   <g id="sem__A__data__axis_0_line_10">
+    <defs>
+     <path id="m14cfeb34e6" d="M 0 2.5  L 0 -2.5  " style="stroke: #d95f0e"/>
+    </defs>
+    <g clip-path="url(#pf843f26270)">
+     <use xlink:href="#m14cfeb34e6" x="203.118855" y="171.506579" style="fill: #d95f0e; stroke: #d95f0e"/>
+    </g>
+   </g>
+   <g id="sem__A__data__axis_0_line_11">
+    <g clip-path="url(#pf843f26270)">
+     <use xlink:href="#m14cfeb34e6" x="350.20723" y="171.506579" style="fill: #d95f0e; stroke: #d95f0e"/>
+    </g>
+   </g>
+   <g id="sem__A__data__axis_0_collection_4">
+    <path d="M 146.3179 205.308358  L 313.442352 205.308358  " clip-path="url(#pf843f26270)" style="fill: none; stroke: #d95f0e; stroke-width: 1.4"/>
+   </g>
+   <g id="sem__A__data__axis_0_line_13">
+    <g clip-path="url(#pf843f26270)">
+     <use xlink:href="#m14cfeb34e6" x="146.3179" y="205.308358" style="fill: #d95f0e; stroke: #d95f0e"/>
+    </g>
+   </g>
+   <g id="sem__A__data__axis_0_line_14">
+    <g clip-path="url(#pf843f26270)">
+     <use xlink:href="#m14cfeb34e6" x="313.442352" y="205.308358" style="fill: #d95f0e; stroke: #d95f0e"/>
+    </g>
+   </g>
+   <g id="sem__A__data__axis_0_collection_5">
+    <path d="M 254.067736 239.110136  L 379.234286 239.110136  " clip-path="url(#pf843f26270)" style="fill: none; stroke: #d95f0e; stroke-width: 1.4"/>
+   </g>
+   <g id="sem__A__data__axis_0_line_16">
+    <g clip-path="url(#pf843f26270)">
+     <use xlink:href="#m14cfeb34e6" x="254.067736" y="239.110136" style="fill: #d95f0e; stroke: #d95f0e"/>
+    </g>
+   </g>
+   <g id="sem__A__data__axis_0_line_17">
+    <g clip-path="url(#pf843f26270)">
+     <use xlink:href="#m14cfeb34e6" x="379.234286" y="239.110136" style="fill: #d95f0e; stroke: #d95f0e"/>
+    </g>
+   </g>
+   <g id="sem__A__data__axis_0_line_0">
+    <defs>
+     <path id="m011e60684f" d="M 0 3  C 0.795609 3 1.55874 2.683901 2.12132 2.12132  C 2.683901 1.55874 3 0.795609 3 0  C 3 -0.795609 2.683901 -1.55874 2.12132 -2.12132  C 1.55874 -2.683901 0.795609 -3 0 -3  C -0.795609 -3 -1.55874 -2.683901 -2.12132 -2.12132  C -2.683901 -1.55874 -3 -0.795609 -3 0  C -3 0.795609 -2.683901 1.55874 -2.12132 2.12132  C -1.55874 2.683901 -0.795609 3 0 3  z " style="stroke: #2c7fb8"/>
+    </defs>
+    <g clip-path="url(#pf843f26270)">
+     <use xlink:href="#m011e60684f" x="304.444157" y="70.101245" style="fill: #2c7fb8; stroke: #2c7fb8"/>
+    </g>
+   </g>
+   <g id="sem__A__data__axis_0_line_3">
+    <g clip-path="url(#pf843f26270)">
+     <use xlink:href="#m011e60684f" x="278.16635" y="103.903023" style="fill: #2c7fb8; stroke: #2c7fb8"/>
+    </g>
+   </g>
+   <g id="sem__A__data__axis_0_line_6">
+    <g clip-path="url(#pf843f26270)">
+     <use xlink:href="#m011e60684f" x="302.39966" y="137.704801" style="fill: #2c7fb8; stroke: #2c7fb8"/>
+    </g>
+   </g>
+   <g id="sem__A__data__axis_0_line_9">
+    <defs>
+     <path id="m8a8c3673a2" d="M 0 3  C 0.795609 3 1.55874 2.683901 2.12132 2.12132  C 2.683901 1.55874 3 0.795609 3 0  C 3 -0.795609 2.683901 -1.55874 2.12132 -2.12132  C 1.55874 -2.683901 0.795609 -3 0 -3  C -0.795609 -3 -1.55874 -2.683901 -2.12132 -2.12132  C -2.683901 -1.55874 -3 -0.795609 -3 0  C -3 0.795609 -2.683901 1.55874 -2.12132 2.12132  C -1.55874 2.683901 -0.795609 3 0 3  z " style="stroke: #d95f0e"/>
+    </defs>
+    <g clip-path="url(#pf843f26270)">
+     <use xlink:href="#m8a8c3673a2" x="276.663043" y="171.506579" style="fill: #d95f0e; stroke: #d95f0e"/>
+    </g>
+   </g>
+   <g id="sem__A__data__axis_0_line_12">
+    <g clip-path="url(#pf843f26270)">
+     <use xlink:href="#m8a8c3673a2" x="229.880126" y="205.308358" style="fill: #d95f0e; stroke: #d95f0e"/>
+    </g>
+   </g>
+   <g id="sem__A__data__axis_0_line_15">
+    <g clip-path="url(#pf843f26270)">
+     <use xlink:href="#m8a8c3673a2" x="316.651011" y="239.110136" style="fill: #d95f0e; stroke: #d95f0e"/>
+    </g>
+   </g>
+  </g><g id="panel_A_labels"><g id="sem__A__labels__axis_0_tick_label_1">
+      <text style="font-size: 8px; font-family: 'Arial'; text-anchor: middle" x="152.610142" y="275.5956" transform="rotate(-0 152.610142 275.5956)">−0.2</text>
+     </g>
+    <g id="sem__A__labels__axis_0_tick_label_2">
+      <text style="font-size: 8px; font-family: 'Arial'; text-anchor: middle" x="212.742425" y="275.5956" transform="rotate(-0 212.742425 275.5956)">−0.1</text>
+     </g>
+    <g id="sem__A__labels__axis_0_tick_label_3">
+      <text style="font-size: 8px; font-family: 'Arial'; text-anchor: middle" x="272.874709" y="275.5956" transform="rotate(-0 272.874709 275.5956)">0.0</text>
+     </g>
+    <g id="sem__A__labels__axis_0_tick_label_4">
+      <text style="font-size: 8px; font-family: 'Arial'; text-anchor: middle" x="333.006992" y="275.5956" transform="rotate(-0 333.006992 275.5956)">0.1</text>
+     </g>
+    <g id="sem__A__labels__axis_0_tick_label_5">
+      <text style="font-size: 8px; font-family: 'Arial'; text-anchor: middle" x="393.139276" y="275.5956" transform="rotate(-0 393.139276 275.5956)">0.2</text>
+     </g>
+    <g id="sem__A__labels__axis_0_tick_label_6">
+      <text style="font-size: 8px; font-family: 'Arial'; text-anchor: middle" x="453.271559" y="275.5956" transform="rotate(-0 453.271559 275.5956)">0.3</text>
+     </g>
+    <g id="sem__A__labels__axis_0_x_label">
+     <text style="font-size: 9px; font-family: 'Arial'; text-anchor: middle" x="302.94085" y="287.831439" transform="rotate(-0 302.94085 287.831439)">Genetic correlation (rg), 95% CI</text>
+    </g>
+   <g id="sem__A__labels__axis_0_tick_label_8">
+      <text style="font-size: 8px; font-family: 'Arial'; text-anchor: end" x="115.544" y="73.013354" transform="rotate(-0 115.544 73.013354)">IBD - broad CRS</text>
+     </g>
+    <g id="sem__A__labels__axis_0_tick_label_9">
+      <text style="font-size: 8px; font-family: 'Arial'; text-anchor: end" x="115.544" y="106.815132" transform="rotate(-0 115.544 106.815132)">CD - broad CRS</text>
+     </g>
+    <g id="sem__A__labels__axis_0_tick_label_10">
+      <text style="font-size: 8px; font-family: 'Arial'; text-anchor: end" x="115.544" y="140.616911" transform="rotate(-0 115.544 140.616911)">UC - broad CRS</text>
+     </g>
+    <g id="sem__A__labels__axis_0_tick_label_11">
+      <text style="font-size: 8px; font-family: 'Arial'; text-anchor: end" x="115.544" y="174.418689" transform="rotate(-0 115.544 174.418689)">IBD - CRSwNP</text>
+     </g>
+    <g id="sem__A__labels__axis_0_tick_label_12">
+      <text style="font-size: 8px; font-family: 'Arial'; text-anchor: end" x="115.544" y="208.220467" transform="rotate(-0 115.544 208.220467)">CD - CRSwNP</text>
+     </g>
+    <g id="sem__A__labels__axis_0_tick_label_13">
+      <text style="font-size: 8px; font-family: 'Arial'; text-anchor: end" x="115.544" y="242.022245" transform="rotate(-0 115.544 242.022245)">UC - CRSwNP</text>
+     </g>
+    <g id="sem__A__labels__axis_0_text_0">
+    <text style="font-weight: 700; font-size: 12px; font-family: 'Arial'; text-anchor: start" x="93.680504" y="33.09804" transform="rotate(-0 93.680504 33.09804)">A</text>
+   </g>
+   <g id="sem__A__labels__axis_0_title_left">
+    <text style="font-weight: 700; font-size: 10.5px; font-family: 'Arial'; text-anchor: start; fill: #243447" x="122.544" y="38.44" transform="rotate(-0 122.544 38.44)">Bounded phenotype matrix</text>
+   </g>
+   </g><g id="panel_A_legend"/><g id="panel_A_annotations"/></g><g id="panel_B"><g id="panel_B_axis"><g id="sem__B__axis__axis_0_guide_1">
+      <path d="M 703.937278 262.771381  L 703.937278 46.44  " clip-path="url(#p6ec6e90ef6)" style="fill: none; stroke: #dce3e8; stroke-width: 0.6; stroke-linecap: square"/>
+     </g>
+     <g id="sem__B__axis__axis_0_guide_20">
+      <g>
+       <use xlink:href="#m3b8f5aa6ca" x="703.937278" y="262.771381" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="sem__B__axis__axis_0_guide_2">
+      <path d="M 755.479235 262.771381  L 755.479235 46.44  " clip-path="url(#p6ec6e90ef6)" style="fill: none; stroke: #dce3e8; stroke-width: 0.6; stroke-linecap: square"/>
+     </g>
+     <g id="sem__B__axis__axis_0_guide_22">
+      <g>
+       <use xlink:href="#m3b8f5aa6ca" x="755.479235" y="262.771381" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="sem__B__axis__axis_0_guide_3">
+      <path d="M 807.021192 262.771381  L 807.021192 46.44  " clip-path="url(#p6ec6e90ef6)" style="fill: none; stroke: #dce3e8; stroke-width: 0.6; stroke-linecap: square"/>
+     </g>
+     <g id="sem__B__axis__axis_0_guide_24">
+      <g>
+       <use xlink:href="#m3b8f5aa6ca" x="807.021192" y="262.771381" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="sem__B__axis__axis_0_guide_4">
+      <path d="M 858.56315 262.771381  L 858.56315 46.44  " clip-path="url(#p6ec6e90ef6)" style="fill: none; stroke: #dce3e8; stroke-width: 0.6; stroke-linecap: square"/>
+     </g>
+     <g id="sem__B__axis__axis_0_guide_26">
+      <g>
+       <use xlink:href="#m3b8f5aa6ca" x="858.56315" y="262.771381" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="sem__B__axis__axis_0_guide_5">
+      <path d="M 910.105107 262.771381  L 910.105107 46.44  " clip-path="url(#p6ec6e90ef6)" style="fill: none; stroke: #dce3e8; stroke-width: 0.6; stroke-linecap: square"/>
+     </g>
+     <g id="sem__B__axis__axis_0_guide_28">
+      <g>
+       <use xlink:href="#m3b8f5aa6ca" x="910.105107" y="262.771381" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="sem__B__axis__axis_0_guide_6">
+      <path d="M 961.647064 262.771381  L 961.647064 46.44  " clip-path="url(#p6ec6e90ef6)" style="fill: none; stroke: #dce3e8; stroke-width: 0.6; stroke-linecap: square"/>
+     </g>
+     <g id="sem__B__axis__axis_0_guide_30">
+      <g>
+       <use xlink:href="#m3b8f5aa6ca" x="961.647064" y="262.771381" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="sem__B__axis__axis_0_guide_7">
+      <path d="M 1013.189021 262.771381  L 1013.189021 46.44  " clip-path="url(#p6ec6e90ef6)" style="fill: none; stroke: #dce3e8; stroke-width: 0.6; stroke-linecap: square"/>
+     </g>
+     <g id="sem__B__axis__axis_0_guide_32">
+      <g>
+       <use xlink:href="#m3b8f5aa6ca" x="1013.189021" y="262.771381" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="sem__B__axis__axis_0_guide_36">
+      <g>
+       <use xlink:href="#m1df99ea49f" x="678.166299" y="62.549784" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="sem__B__axis__axis_0_guide_38">
+      <g>
+       <use xlink:href="#m1df99ea49f" x="678.166299" y="85.56376" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="sem__B__axis__axis_0_guide_40">
+      <g>
+       <use xlink:href="#m1df99ea49f" x="678.166299" y="108.577737" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="sem__B__axis__axis_0_guide_42">
+      <g>
+       <use xlink:href="#m1df99ea49f" x="678.166299" y="131.591714" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="sem__B__axis__axis_0_guide_44">
+      <g>
+       <use xlink:href="#m1df99ea49f" x="678.166299" y="154.60569" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="sem__B__axis__axis_0_guide_46">
+      <g>
+       <use xlink:href="#m1df99ea49f" x="678.166299" y="177.619667" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="sem__B__axis__axis_0_guide_48">
+      <g>
+       <use xlink:href="#m1df99ea49f" x="678.166299" y="200.633644" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="sem__B__axis__axis_0_guide_50">
+      <g>
+       <use xlink:href="#m1df99ea49f" x="678.166299" y="223.64762" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="sem__B__axis__axis_0_guide_52">
+      <g>
+       <use xlink:href="#m1df99ea49f" x="678.166299" y="246.661597" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="sem__B__axis__axis_0_spine_left">
+    <path d="M 678.166299 262.771381  L 678.166299 46.44  " style="fill: none; stroke: #000000; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="sem__B__axis__axis_0_spine_bottom">
+    <path d="M 678.166299 262.771381  L 1038.96 262.771381  " style="fill: none; stroke: #000000; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   </g><g id="panel_B_data"><g id="sem__B__data__axis_0_patch_0">
+    <path d="M 678.166299 72.445794  L 1038.96 72.445794  L 1038.96 52.653774  L 678.166299 52.653774  z " clip-path="url(#p6ec6e90ef6)" style="fill: #f5f8fa; stroke: #f5f8fa; stroke-linejoin: miter"/>
+   </g>
+   <g id="sem__B__data__axis_0_patch_1">
+    <path d="M 678.166299 118.473747  L 1038.96 118.473747  L 1038.96 98.681727  L 678.166299 98.681727  z " clip-path="url(#p6ec6e90ef6)" style="fill: #f5f8fa; stroke: #f5f8fa; stroke-linejoin: miter"/>
+   </g>
+   <g id="sem__B__data__axis_0_patch_2">
+    <path d="M 678.166299 164.5017  L 1038.96 164.5017  L 1038.96 144.70968  L 678.166299 144.70968  z " clip-path="url(#p6ec6e90ef6)" style="fill: #f5f8fa; stroke: #f5f8fa; stroke-linejoin: miter"/>
+   </g>
+   <g id="sem__B__data__axis_0_patch_3">
+    <path d="M 678.166299 210.529654  L 1038.96 210.529654  L 1038.96 190.737634  L 678.166299 190.737634  z " clip-path="url(#p6ec6e90ef6)" style="fill: #f5f8fa; stroke: #f5f8fa; stroke-linejoin: miter"/>
+   </g>
+   <g id="sem__B__data__axis_0_patch_4">
+    <path d="M 678.166299 256.557607  L 1038.96 256.557607  L 1038.96 236.765587  L 678.166299 236.765587  z " clip-path="url(#p6ec6e90ef6)" style="fill: #f5f8fa; stroke: #f5f8fa; stroke-linejoin: miter"/>
+   </g>
+   <g id="sem__B__data__axis_0_line_27">
+    <path d="M 807.021192 262.771381  L 807.021192 46.44  " clip-path="url(#p6ec6e90ef6)" style="fill: none; stroke-dasharray: 2.7,1.8; stroke-dashoffset: 0; stroke: #5e6b73; stroke-width: 0.9"/>
+   </g>
+   <g id="sem__B__data__axis_0_collection_0">
+    <path d="M 784.812794 62.549784  L 896.543387 62.549784  " clip-path="url(#p6ec6e90ef6)" style="fill: none; stroke: #756bb1; stroke-width: 1.4"/>
+   </g>
+   <g id="sem__B__data__axis_0_line_1">
+    <defs>
+     <path id="ma86604d9e2" d="M 0 2.5  L 0 -2.5  " style="stroke: #756bb1"/>
+    </defs>
+    <g clip-path="url(#p6ec6e90ef6)">
+     <use xlink:href="#ma86604d9e2" x="784.812794" y="62.549784" style="fill: #756bb1; stroke: #756bb1"/>
+    </g>
+   </g>
+   <g id="sem__B__data__axis_0_line_2">
+    <g clip-path="url(#p6ec6e90ef6)">
+     <use xlink:href="#ma86604d9e2" x="896.543387" y="62.549784" style="fill: #756bb1; stroke: #756bb1"/>
+    </g>
+   </g>
+   <g id="sem__B__data__axis_0_collection_1">
+    <path d="M 759.990187 85.56376  L 873.741225 85.56376  " clip-path="url(#p6ec6e90ef6)" style="fill: none; stroke: #756bb1; stroke-width: 1.4"/>
+   </g>
+   <g id="sem__B__data__axis_0_line_4">
+    <g clip-path="url(#p6ec6e90ef6)">
+     <use xlink:href="#ma86604d9e2" x="759.990187" y="85.56376" style="fill: #756bb1; stroke: #756bb1"/>
+    </g>
+   </g>
+   <g id="sem__B__data__axis_0_line_5">
+    <g clip-path="url(#p6ec6e90ef6)">
+     <use xlink:href="#ma86604d9e2" x="873.741225" y="85.56376" style="fill: #756bb1; stroke: #756bb1"/>
+    </g>
+   </g>
+   <g id="sem__B__data__axis_0_collection_2">
+    <path d="M 772.448909 108.577737  L 910.041195 108.577737  " clip-path="url(#p6ec6e90ef6)" style="fill: none; stroke: #756bb1; stroke-width: 1.4"/>
+   </g>
+   <g id="sem__B__data__axis_0_line_7">
+    <g clip-path="url(#p6ec6e90ef6)">
+     <use xlink:href="#ma86604d9e2" x="772.448909" y="108.577737" style="fill: #756bb1; stroke: #756bb1"/>
+    </g>
+   </g>
+   <g id="sem__B__data__axis_0_line_8">
+    <g clip-path="url(#p6ec6e90ef6)">
+     <use xlink:href="#ma86604d9e2" x="910.041195" y="108.577737" style="fill: #756bb1; stroke: #756bb1"/>
+    </g>
+   </g>
+   <g id="sem__B__data__axis_0_collection_3">
+    <path d="M 746.376925 131.591714  L 864.572942 131.591714  " clip-path="url(#p6ec6e90ef6)" style="fill: none; stroke: #d95f0e; stroke-width: 1.4"/>
+   </g>
+   <g id="sem__B__data__axis_0_line_10">
+    <g clip-path="url(#p6ec6e90ef6)">
+     <use xlink:href="#m14cfeb34e6" x="746.376925" y="131.591714" style="fill: #d95f0e; stroke: #d95f0e"/>
+    </g>
+   </g>
+   <g id="sem__B__data__axis_0_line_11">
+    <g clip-path="url(#p6ec6e90ef6)">
+     <use xlink:href="#m14cfeb34e6" x="864.572942" y="131.591714" style="fill: #d95f0e; stroke: #d95f0e"/>
+    </g>
+   </g>
+   <g id="sem__B__data__axis_0_collection_4">
+    <path d="M 702.254948 154.60569  L 835.402256 154.60569  " clip-path="url(#p6ec6e90ef6)" style="fill: none; stroke: #d95f0e; stroke-width: 1.4"/>
+   </g>
+   <g id="sem__B__data__axis_0_line_13">
+    <g clip-path="url(#p6ec6e90ef6)">
+     <use xlink:href="#m14cfeb34e6" x="702.254948" y="154.60569" style="fill: #d95f0e; stroke: #d95f0e"/>
+    </g>
+   </g>
+   <g id="sem__B__data__axis_0_line_14">
+    <g clip-path="url(#p6ec6e90ef6)">
+     <use xlink:href="#m14cfeb34e6" x="835.402256" y="154.60569" style="fill: #d95f0e; stroke: #d95f0e"/>
+    </g>
+   </g>
+   <g id="sem__B__data__axis_0_collection_5">
+    <path d="M 783.02738 177.619667  L 891.525262 177.619667  " clip-path="url(#p6ec6e90ef6)" style="fill: none; stroke: #d95f0e; stroke-width: 1.4"/>
+   </g>
+   <g id="sem__B__data__axis_0_line_16">
+    <g clip-path="url(#p6ec6e90ef6)">
+     <use xlink:href="#m14cfeb34e6" x="783.02738" y="177.619667" style="fill: #d95f0e; stroke: #d95f0e"/>
+    </g>
+   </g>
+   <g id="sem__B__data__axis_0_line_17">
+    <g clip-path="url(#p6ec6e90ef6)">
+     <use xlink:href="#m14cfeb34e6" x="891.525262" y="177.619667" style="fill: #d95f0e; stroke: #d95f0e"/>
+    </g>
+   </g>
+   <g id="sem__B__data__axis_0_collection_6">
+    <path d="M 754.561788 200.633644  L 977.82093 200.633644  " clip-path="url(#p6ec6e90ef6)" style="fill: none; stroke: #8c8c8c; stroke-width: 1.4"/>
+   </g>
+   <g id="sem__B__data__axis_0_line_19">
+    <defs>
+     <path id="m65395f997a" d="M 0 2.5  L 0 -2.5  " style="stroke: #8c8c8c"/>
+    </defs>
+    <g clip-path="url(#p6ec6e90ef6)">
+     <use xlink:href="#m65395f997a" x="754.561788" y="200.633644" style="fill: #8c8c8c; stroke: #8c8c8c"/>
+    </g>
+   </g>
+   <g id="sem__B__data__axis_0_line_20">
+    <g clip-path="url(#p6ec6e90ef6)">
+     <use xlink:href="#m65395f997a" x="977.82093" y="200.633644" style="fill: #8c8c8c; stroke: #8c8c8c"/>
+    </g>
+   </g>
+   <g id="sem__B__data__axis_0_collection_7">
+    <path d="M 740.581548 223.64762  L 957.577311 223.64762  " clip-path="url(#p6ec6e90ef6)" style="fill: none; stroke: #8c8c8c; stroke-width: 1.4"/>
+   </g>
+   <g id="sem__B__data__axis_0_line_22">
+    <g clip-path="url(#p6ec6e90ef6)">
+     <use xlink:href="#m65395f997a" x="740.581548" y="223.64762" style="fill: #8c8c8c; stroke: #8c8c8c"/>
+    </g>
+   </g>
+   <g id="sem__B__data__axis_0_line_23">
+    <g clip-path="url(#p6ec6e90ef6)">
+     <use xlink:href="#m65395f997a" x="957.577311" y="223.64762" style="fill: #8c8c8c; stroke: #8c8c8c"/>
+    </g>
+   </g>
+   <g id="sem__B__data__axis_0_collection_8">
+    <path d="M 723.636614 246.661597  L 992.355762 246.661597  " clip-path="url(#p6ec6e90ef6)" style="fill: none; stroke: #8c8c8c; stroke-width: 1.4"/>
+   </g>
+   <g id="sem__B__data__axis_0_line_25">
+    <g clip-path="url(#p6ec6e90ef6)">
+     <use xlink:href="#m65395f997a" x="723.636614" y="246.661597" style="fill: #8c8c8c; stroke: #8c8c8c"/>
+    </g>
+   </g>
+   <g id="sem__B__data__axis_0_line_26">
+    <g clip-path="url(#p6ec6e90ef6)">
+     <use xlink:href="#m65395f997a" x="992.355762" y="246.661597" style="fill: #8c8c8c; stroke: #8c8c8c"/>
+    </g>
+   </g>
+   <g id="sem__B__data__axis_0_line_0">
+    <defs>
+     <path id="mf44bce7bbd" d="M 0 3  C 0.795609 3 1.55874 2.683901 2.12132 2.12132  C 2.683901 1.55874 3 0.795609 3 0  C 3 -0.795609 2.683901 -1.55874 2.12132 -2.12132  C 1.55874 -2.683901 0.795609 -3 0 -3  C -0.795609 -3 -1.55874 -2.683901 -2.12132 -2.12132  C -2.683901 -1.55874 -3 -0.795609 -3 0  C -3 0.795609 -2.683901 1.55874 -2.12132 2.12132  C -1.55874 2.683901 -0.795609 3 0 3  z " style="stroke: #756bb1"/>
+    </defs>
+    <g clip-path="url(#p6ec6e90ef6)">
+     <use xlink:href="#mf44bce7bbd" x="840.67809" y="62.549784" style="fill: #756bb1; stroke: #756bb1"/>
+    </g>
+   </g>
+   <g id="sem__B__data__axis_0_line_3">
+    <g clip-path="url(#p6ec6e90ef6)">
+     <use xlink:href="#mf44bce7bbd" x="816.865706" y="85.56376" style="fill: #756bb1; stroke: #756bb1"/>
+    </g>
+   </g>
+   <g id="sem__B__data__axis_0_line_6">
+    <g clip-path="url(#p6ec6e90ef6)">
+     <use xlink:href="#mf44bce7bbd" x="841.245052" y="108.577737" style="fill: #756bb1; stroke: #756bb1"/>
+    </g>
+   </g>
+   <g id="sem__B__data__axis_0_line_9">
+    <g clip-path="url(#p6ec6e90ef6)">
+     <use xlink:href="#m8a8c3673a2" x="805.474934" y="131.591714" style="fill: #d95f0e; stroke: #d95f0e"/>
+    </g>
+   </g>
+   <g id="sem__B__data__axis_0_line_12">
+    <g clip-path="url(#p6ec6e90ef6)">
+     <use xlink:href="#m8a8c3673a2" x="768.828602" y="154.60569" style="fill: #d95f0e; stroke: #d95f0e"/>
+    </g>
+   </g>
+   <g id="sem__B__data__axis_0_line_15">
+    <g clip-path="url(#p6ec6e90ef6)">
+     <use xlink:href="#m8a8c3673a2" x="837.276321" y="177.619667" style="fill: #d95f0e; stroke: #d95f0e"/>
+    </g>
+   </g>
+   <g id="sem__B__data__axis_0_line_18">
+    <defs>
+     <path id="md44b153e47" d="M 0 3  C 0.795609 3 1.55874 2.683901 2.12132 2.12132  C 2.683901 1.55874 3 0.795609 3 0  C 3 -0.795609 2.683901 -1.55874 2.12132 -2.12132  C 1.55874 -2.683901 0.795609 -3 0 -3  C -0.795609 -3 -1.55874 -2.683901 -2.12132 -2.12132  C -2.683901 -1.55874 -3 -0.795609 -3 0  C -3 0.795609 -2.683901 1.55874 -2.12132 2.12132  C -1.55874 2.683901 -0.795609 3 0 3  z " style="stroke: #8c8c8c"/>
+    </defs>
+    <g clip-path="url(#p6ec6e90ef6)">
+     <use xlink:href="#md44b153e47" x="866.191359" y="200.633644" style="fill: #ffffff; stroke: #8c8c8c"/>
+    </g>
+   </g>
+   <g id="sem__B__data__axis_0_line_21">
+    <g clip-path="url(#p6ec6e90ef6)">
+     <use xlink:href="#md44b153e47" x="849.079429" y="223.64762" style="fill: #ffffff; stroke: #8c8c8c"/>
+    </g>
+   </g>
+   <g id="sem__B__data__axis_0_line_24">
+    <g clip-path="url(#p6ec6e90ef6)">
+     <use xlink:href="#md44b153e47" x="857.996188" y="246.661597" style="fill: #ffffff; stroke: #8c8c8c"/>
+    </g>
+   </g>
+  </g><g id="panel_B_labels"><g id="sem__B__labels__axis_0_tick_label_1">
+      <text style="font-size: 8px; font-family: 'Arial'; text-anchor: middle" x="703.937278" y="275.5956" transform="rotate(-0 703.937278 275.5956)">−0.2</text>
+     </g>
+    <g id="sem__B__labels__axis_0_tick_label_2">
+      <text style="font-size: 8px; font-family: 'Arial'; text-anchor: middle" x="755.479235" y="275.5956" transform="rotate(-0 755.479235 275.5956)">−0.1</text>
+     </g>
+    <g id="sem__B__labels__axis_0_tick_label_3">
+      <text style="font-size: 8px; font-family: 'Arial'; text-anchor: middle" x="807.021192" y="275.5956" transform="rotate(-0 807.021192 275.5956)">0.0</text>
+     </g>
+    <g id="sem__B__labels__axis_0_tick_label_4">
+      <text style="font-size: 8px; font-family: 'Arial'; text-anchor: middle" x="858.56315" y="275.5956" transform="rotate(-0 858.56315 275.5956)">0.1</text>
+     </g>
+    <g id="sem__B__labels__axis_0_tick_label_5">
+      <text style="font-size: 8px; font-family: 'Arial'; text-anchor: middle" x="910.105107" y="275.5956" transform="rotate(-0 910.105107 275.5956)">0.2</text>
+     </g>
+    <g id="sem__B__labels__axis_0_tick_label_6">
+      <text style="font-size: 8px; font-family: 'Arial'; text-anchor: middle" x="961.647064" y="275.5956" transform="rotate(-0 961.647064 275.5956)">0.3</text>
+     </g>
+    <g id="sem__B__labels__axis_0_tick_label_7">
+      <text style="font-size: 8px; font-family: 'Arial'; text-anchor: middle" x="1013.189021" y="275.5956" transform="rotate(-0 1013.189021 275.5956)">0.4</text>
+     </g>
+    <g id="sem__B__labels__axis_0_x_label">
+     <text style="font-size: 9px; font-family: 'Arial'; text-anchor: middle" x="858.56315" y="287.831439" transform="rotate(-0 858.56315 287.831439)">Genetic correlation (rg), 95% CI</text>
+    </g>
+   <g id="sem__B__labels__axis_0_tick_label_9">
+      <text style="font-size: 8px; font-family: 'Arial'; text-anchor: end" x="671.166299" y="65.461893" transform="rotate(-0 671.166299 65.461893)">IBD - CRSsNP</text>
+     </g>
+    <g id="sem__B__labels__axis_0_tick_label_10">
+      <text style="font-size: 8px; font-family: 'Arial'; text-anchor: end" x="671.166299" y="88.47587" transform="rotate(-0 671.166299 88.47587)">CD - CRSsNP</text>
+     </g>
+    <g id="sem__B__labels__axis_0_tick_label_11">
+      <text style="font-size: 8px; font-family: 'Arial'; text-anchor: end" x="671.166299" y="111.489846" transform="rotate(-0 671.166299 111.489846)">UC - CRSsNP</text>
+     </g>
+    <g id="sem__B__labels__axis_0_tick_label_12">
+      <text style="font-size: 8px; font-family: 'Arial'; text-anchor: end" x="671.166299" y="134.503823" transform="rotate(-0 671.166299 134.503823)">IBD - nasal-polyp proxy</text>
+     </g>
+    <g id="sem__B__labels__axis_0_tick_label_13">
+      <text style="font-size: 8px; font-family: 'Arial'; text-anchor: end" x="671.166299" y="157.5178" transform="rotate(-0 671.166299 157.5178)">CD - nasal-polyp proxy</text>
+     </g>
+    <g id="sem__B__labels__axis_0_tick_label_14">
+      <text style="font-size: 8px; font-family: 'Arial'; text-anchor: end" x="671.166299" y="180.531776" transform="rotate(-0 671.166299 180.531776)">UC - nasal-polyp proxy</text>
+     </g>
+    <g id="sem__B__labels__axis_0_tick_label_15">
+      <text style="font-size: 8px; font-family: 'Arial'; text-anchor: end" x="671.166299" y="203.545753" transform="rotate(-0 671.166299 203.545753)">IBD - UKB broad CRS</text>
+     </g>
+    <g id="sem__B__labels__axis_0_tick_label_16">
+      <text style="font-size: 8px; font-family: 'Arial'; text-anchor: end" x="671.166299" y="226.55973" transform="rotate(-0 671.166299 226.55973)">CD - UKB broad CRS</text>
+     </g>
+    <g id="sem__B__labels__axis_0_tick_label_17">
+      <text style="font-size: 8px; font-family: 'Arial'; text-anchor: end" x="671.166299" y="249.573706" transform="rotate(-0 671.166299 249.573706)">UC - UKB broad CRS</text>
+     </g>
+    <g id="sem__B__labels__axis_0_text_0">
+    <text style="font-weight: 700; font-size: 12px; font-family: 'Arial'; text-anchor: start" x="649.302803" y="33.09804" transform="rotate(-0 649.302803 33.09804)">B</text>
+   </g>
+   <g id="sem__B__labels__axis_0_title_left">
+    <text style="font-weight: 700; font-size: 10.5px; font-family: 'Arial'; text-anchor: start; fill: #243447" x="678.166299" y="38.44" transform="rotate(-0 678.166299 38.44)">Subtype and source context</text>
+   </g>
+   </g><g id="panel_B_legend"/><g id="panel_B_annotations"/></g><g id="panel_C"><g id="panel_C_axis"><g id="sem__C__axis__axis_0_guide_1">
+      <path d="M 142.588094 563.472  L 142.588094 347.140619  " clip-path="url(#p6896efe445)" style="fill: none; stroke: #dce3e8; stroke-width: 0.6; stroke-linecap: square"/>
+     </g>
+     <g id="sem__C__axis__axis_0_guide_18">
+      <g>
+       <use xlink:href="#m3b8f5aa6ca" x="142.588094" y="563.472" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="sem__C__axis__axis_0_guide_2">
+      <path d="M 182.676283 563.472  L 182.676283 347.140619  " clip-path="url(#p6896efe445)" style="fill: none; stroke: #dce3e8; stroke-width: 0.6; stroke-linecap: square"/>
+     </g>
+     <g id="sem__C__axis__axis_0_guide_20">
+      <g>
+       <use xlink:href="#m3b8f5aa6ca" x="182.676283" y="563.472" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="sem__C__axis__axis_0_guide_3">
+      <path d="M 222.764472 563.472  L 222.764472 347.140619  " clip-path="url(#p6896efe445)" style="fill: none; stroke: #dce3e8; stroke-width: 0.6; stroke-linecap: square"/>
+     </g>
+     <g id="sem__C__axis__axis_0_guide_22">
+      <g>
+       <use xlink:href="#m3b8f5aa6ca" x="222.764472" y="563.472" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="sem__C__axis__axis_0_guide_4">
+      <path d="M 262.852661 563.472  L 262.852661 347.140619  " clip-path="url(#p6896efe445)" style="fill: none; stroke: #dce3e8; stroke-width: 0.6; stroke-linecap: square"/>
+     </g>
+     <g id="sem__C__axis__axis_0_guide_24">
+      <g>
+       <use xlink:href="#m3b8f5aa6ca" x="262.852661" y="563.472" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="sem__C__axis__axis_0_guide_5">
+      <path d="M 302.94085 563.472  L 302.94085 347.140619  " clip-path="url(#p6896efe445)" style="fill: none; stroke: #dce3e8; stroke-width: 0.6; stroke-linecap: square"/>
+     </g>
+     <g id="sem__C__axis__axis_0_guide_26">
+      <g>
+       <use xlink:href="#m3b8f5aa6ca" x="302.94085" y="563.472" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="sem__C__axis__axis_0_guide_6">
+      <path d="M 343.029039 563.472  L 343.029039 347.140619  " clip-path="url(#p6896efe445)" style="fill: none; stroke: #dce3e8; stroke-width: 0.6; stroke-linecap: square"/>
+     </g>
+     <g id="sem__C__axis__axis_0_guide_28">
+      <g>
+       <use xlink:href="#m3b8f5aa6ca" x="343.029039" y="563.472" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="sem__C__axis__axis_0_guide_7">
+      <path d="M 383.117228 563.472  L 383.117228 347.140619  " clip-path="url(#p6896efe445)" style="fill: none; stroke: #dce3e8; stroke-width: 0.6; stroke-linecap: square"/>
+     </g>
+     <g id="sem__C__axis__axis_0_guide_30">
+      <g>
+       <use xlink:href="#m3b8f5aa6ca" x="383.117228" y="563.472" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="sem__C__axis__axis_0_guide_8">
+      <path d="M 423.205417 563.472  L 423.205417 347.140619  " clip-path="url(#p6896efe445)" style="fill: none; stroke: #dce3e8; stroke-width: 0.6; stroke-linecap: square"/>
+     </g>
+     <g id="sem__C__axis__axis_0_guide_32">
+      <g>
+       <use xlink:href="#m3b8f5aa6ca" x="423.205417" y="563.472" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="sem__C__axis__axis_0_guide_9">
+      <path d="M 463.293606 563.472  L 463.293606 347.140619  " clip-path="url(#p6896efe445)" style="fill: none; stroke: #dce3e8; stroke-width: 0.6; stroke-linecap: square"/>
+     </g>
+     <g id="sem__C__axis__axis_0_guide_34">
+      <g>
+       <use xlink:href="#m3b8f5aa6ca" x="463.293606" y="563.472" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="sem__C__axis__axis_0_guide_38">
+      <g>
+       <use xlink:href="#m1df99ea49f" x="122.544" y="375.183576" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="sem__C__axis__axis_0_guide_40">
+      <g>
+       <use xlink:href="#m1df99ea49f" x="122.544" y="415.244943" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="sem__C__axis__axis_0_guide_42">
+      <g>
+       <use xlink:href="#m1df99ea49f" x="122.544" y="455.30631" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="sem__C__axis__axis_0_guide_44">
+      <g>
+       <use xlink:href="#m1df99ea49f" x="122.544" y="495.367676" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="sem__C__axis__axis_0_guide_46">
+      <g>
+       <use xlink:href="#m1df99ea49f" x="122.544" y="535.429043" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="sem__C__axis__axis_0_spine_left">
+    <path d="M 122.544 563.472  L 122.544 347.140619  " style="fill: none; stroke: #000000; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="sem__C__axis__axis_0_spine_bottom">
+    <path d="M 122.544 563.472  L 483.337701 563.472  " style="fill: none; stroke: #000000; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   </g><g id="panel_C_data"><g id="sem__C__data__axis_0_patch_0">
+    <path d="M 122.544 392.409964  L 483.337701 392.409964  L 483.337701 357.957188  L 122.544 357.957188  z " clip-path="url(#p6896efe445)" style="fill: #f5f8fa; stroke: #f5f8fa; stroke-linejoin: miter"/>
+   </g>
+   <g id="sem__C__data__axis_0_patch_1">
+    <path d="M 122.544 472.532697  L 483.337701 472.532697  L 483.337701 438.079922  L 122.544 438.079922  z " clip-path="url(#p6896efe445)" style="fill: #f5f8fa; stroke: #f5f8fa; stroke-linejoin: miter"/>
+   </g>
+   <g id="sem__C__data__axis_0_patch_2">
+    <path d="M 122.544 552.655431  L 483.337701 552.655431  L 483.337701 518.202656  L 122.544 518.202656  z " clip-path="url(#p6896efe445)" style="fill: #f5f8fa; stroke: #f5f8fa; stroke-linejoin: miter"/>
+   </g>
+   <g id="sem__C__data__axis_0_line_15">
+    <path d="M 182.676283 563.472  L 182.676283 347.140619  " clip-path="url(#p6896efe445)" style="fill: none; stroke-dasharray: 2.7,1.8; stroke-dashoffset: 0; stroke: #5e6b73; stroke-width: 0.9"/>
+   </g>
+   <g id="sem__C__data__axis_0_collection_0">
+    <path d="M 188.211661 375.183576  L 259.241517 375.183576  " clip-path="url(#p6896efe445)" style="fill: none; stroke: #b2182b; stroke-width: 1.4"/>
+   </g>
+   <g id="sem__C__data__axis_0_line_1">
+    <defs>
+     <path id="m8b12b26fdb" d="M 0 2.5  L 0 -2.5  " style="stroke: #b2182b"/>
+    </defs>
+    <g clip-path="url(#p6896efe445)">
+     <use xlink:href="#m8b12b26fdb" x="188.211661" y="375.183576" style="fill: #b2182b; stroke: #b2182b"/>
+    </g>
+   </g>
+   <g id="sem__C__data__axis_0_line_2">
+    <g clip-path="url(#p6896efe445)">
+     <use xlink:href="#m8b12b26fdb" x="259.241517" y="375.183576" style="fill: #b2182b; stroke: #b2182b"/>
+    </g>
+   </g>
+   <g id="sem__C__data__axis_0_collection_1">
+    <path d="M 187.932647 415.244943  L 266.976934 415.244943  " clip-path="url(#p6896efe445)" style="fill: none; stroke: #b2182b; stroke-width: 1.4"/>
+   </g>
+   <g id="sem__C__data__axis_0_line_4">
+    <g clip-path="url(#p6896efe445)">
+     <use xlink:href="#m8b12b26fdb" x="187.932647" y="415.244943" style="fill: #b2182b; stroke: #b2182b"/>
+    </g>
+   </g>
+   <g id="sem__C__data__axis_0_line_5">
+    <g clip-path="url(#p6896efe445)">
+     <use xlink:href="#m8b12b26fdb" x="266.976934" y="415.244943" style="fill: #b2182b; stroke: #b2182b"/>
+    </g>
+   </g>
+   <g id="sem__C__data__axis_0_collection_2">
+    <path d="M 171.44678 455.30631  L 237.762266 455.30631  " clip-path="url(#p6896efe445)" style="fill: none; stroke: #b2182b; stroke-width: 1.4"/>
+   </g>
+   <g id="sem__C__data__axis_0_line_7">
+    <g clip-path="url(#p6896efe445)">
+     <use xlink:href="#m8b12b26fdb" x="171.44678" y="455.30631" style="fill: #b2182b; stroke: #b2182b"/>
+    </g>
+   </g>
+   <g id="sem__C__data__axis_0_line_8">
+    <g clip-path="url(#p6896efe445)">
+     <use xlink:href="#m8b12b26fdb" x="237.762266" y="455.30631" style="fill: #b2182b; stroke: #b2182b"/>
+    </g>
+   </g>
+   <g id="sem__C__data__axis_0_collection_3">
+    <path d="M 367.758641 495.367676  L 438.00277 495.367676  " clip-path="url(#p6896efe445)" style="fill: none; stroke: #b2182b; stroke-width: 1.4"/>
+   </g>
+   <g id="sem__C__data__axis_0_line_10">
+    <g clip-path="url(#p6896efe445)">
+     <use xlink:href="#m8b12b26fdb" x="367.758641" y="495.367676" style="fill: #b2182b; stroke: #b2182b"/>
+    </g>
+   </g>
+   <g id="sem__C__data__axis_0_line_11">
+    <g clip-path="url(#p6896efe445)">
+     <use xlink:href="#m8b12b26fdb" x="438.00277" y="495.367676" style="fill: #b2182b; stroke: #b2182b"/>
+    </g>
+   </g>
+   <g id="sem__C__data__axis_0_collection_4">
+    <path d="M 381.138475 535.429043  L 458.297014 535.429043  " clip-path="url(#p6896efe445)" style="fill: none; stroke: #b2182b; stroke-width: 1.4"/>
+   </g>
+   <g id="sem__C__data__axis_0_line_13">
+    <g clip-path="url(#p6896efe445)">
+     <use xlink:href="#m8b12b26fdb" x="381.138475" y="535.429043" style="fill: #b2182b; stroke: #b2182b"/>
+    </g>
+   </g>
+   <g id="sem__C__data__axis_0_line_14">
+    <g clip-path="url(#p6896efe445)">
+     <use xlink:href="#m8b12b26fdb" x="458.297014" y="535.429043" style="fill: #b2182b; stroke: #b2182b"/>
+    </g>
+   </g>
+   <g id="sem__C__data__axis_0_line_0">
+    <defs>
+     <path id="mb48d3f17a5" d="M 0 3  C 0.795609 3 1.55874 2.683901 2.12132 2.12132  C 2.683901 1.55874 3 0.795609 3 0  C 3 -0.795609 2.683901 -1.55874 2.12132 -2.12132  C 1.55874 -2.683901 0.795609 -3 0 -3  C -0.795609 -3 -1.55874 -2.683901 -2.12132 -2.12132  C -2.683901 -1.55874 -3 -0.795609 -3 0  C -3 0.795609 -2.683901 1.55874 -2.12132 2.12132  C -1.55874 2.683901 -0.795609 3 0 3  z " style="stroke: #b2182b"/>
+    </defs>
+    <g clip-path="url(#p6896efe445)">
+     <use xlink:href="#mb48d3f17a5" x="223.726589" y="375.183576" style="fill: #b2182b; stroke: #b2182b"/>
+    </g>
+   </g>
+   <g id="sem__C__data__axis_0_line_3">
+    <g clip-path="url(#p6896efe445)">
+     <use xlink:href="#mb48d3f17a5" x="227.454791" y="415.244943" style="fill: #b2182b; stroke: #b2182b"/>
+    </g>
+   </g>
+   <g id="sem__C__data__axis_0_line_6">
+    <g clip-path="url(#p6896efe445)">
+     <use xlink:href="#mb48d3f17a5" x="204.604523" y="455.30631" style="fill: #b2182b; stroke: #b2182b"/>
+    </g>
+   </g>
+   <g id="sem__C__data__axis_0_line_9">
+    <g clip-path="url(#p6896efe445)">
+     <use xlink:href="#mb48d3f17a5" x="402.880706" y="495.367676" style="fill: #b2182b; stroke: #b2182b"/>
+    </g>
+   </g>
+   <g id="sem__C__data__axis_0_line_12">
+    <g clip-path="url(#p6896efe445)">
+     <use xlink:href="#mb48d3f17a5" x="419.717745" y="535.429043" style="fill: #b2182b; stroke: #b2182b"/>
+    </g>
+   </g>
+  </g><g id="panel_C_labels"><g id="sem__C__labels__axis_0_tick_label_1">
+      <text style="font-size: 8px; font-family: 'Arial'; text-anchor: middle" x="142.588094" y="576.296219" transform="rotate(-0 142.588094 576.296219)">−0.1</text>
+     </g>
+    <g id="sem__C__labels__axis_0_tick_label_2">
+      <text style="font-size: 8px; font-family: 'Arial'; text-anchor: middle" x="182.676283" y="576.296219" transform="rotate(-0 182.676283 576.296219)">0.0</text>
+     </g>
+    <g id="sem__C__labels__axis_0_tick_label_3">
+      <text style="font-size: 8px; font-family: 'Arial'; text-anchor: middle" x="222.764472" y="576.296219" transform="rotate(-0 222.764472 576.296219)">0.1</text>
+     </g>
+    <g id="sem__C__labels__axis_0_tick_label_4">
+      <text style="font-size: 8px; font-family: 'Arial'; text-anchor: middle" x="262.852661" y="576.296219" transform="rotate(-0 262.852661 576.296219)">0.2</text>
+     </g>
+    <g id="sem__C__labels__axis_0_tick_label_5">
+      <text style="font-size: 8px; font-family: 'Arial'; text-anchor: middle" x="302.94085" y="576.296219" transform="rotate(-0 302.94085 576.296219)">0.3</text>
+     </g>
+    <g id="sem__C__labels__axis_0_tick_label_6">
+      <text style="font-size: 8px; font-family: 'Arial'; text-anchor: middle" x="343.029039" y="576.296219" transform="rotate(-0 343.029039 576.296219)">0.4</text>
+     </g>
+    <g id="sem__C__labels__axis_0_tick_label_7">
+      <text style="font-size: 8px; font-family: 'Arial'; text-anchor: middle" x="383.117228" y="576.296219" transform="rotate(-0 383.117228 576.296219)">0.5</text>
+     </g>
+    <g id="sem__C__labels__axis_0_tick_label_8">
+      <text style="font-size: 8px; font-family: 'Arial'; text-anchor: middle" x="423.205417" y="576.296219" transform="rotate(-0 423.205417 576.296219)">0.6</text>
+     </g>
+    <g id="sem__C__labels__axis_0_tick_label_9">
+      <text style="font-size: 8px; font-family: 'Arial'; text-anchor: middle" x="463.293606" y="576.296219" transform="rotate(-0 463.293606 576.296219)">0.7</text>
+     </g>
+    <g id="sem__C__labels__axis_0_x_label">
+     <text style="font-size: 9px; font-family: 'Arial'; text-anchor: middle" x="302.94085" y="588.532059" transform="rotate(-0 302.94085 588.532059)">Genetic correlation (rg), 95% CI</text>
+    </g>
+   <g id="sem__C__labels__axis_0_tick_label_11">
+      <text style="font-size: 8px; font-family: 'Arial'; text-anchor: end" x="115.544" y="378.095685" transform="rotate(-0 115.544 378.095685)">IBD - asthma</text>
+     </g>
+    <g id="sem__C__labels__axis_0_tick_label_12">
+      <text style="font-size: 8px; font-family: 'Arial'; text-anchor: end" x="115.544" y="418.157052" transform="rotate(-0 115.544 418.157052)">CD - asthma</text>
+     </g>
+    <g id="sem__C__labels__axis_0_tick_label_13">
+      <text style="font-size: 8px; font-family: 'Arial'; text-anchor: end" x="115.544" y="458.218419" transform="rotate(-0 115.544 458.218419)">UC - asthma</text>
+     </g>
+    <g id="sem__C__labels__axis_0_tick_label_14">
+      <text style="font-size: 8px; font-family: 'Arial'; text-anchor: end" x="115.544" y="498.279786" transform="rotate(-0 115.544 498.279786)">CRSwNP - asthma</text>
+     </g>
+    <g id="sem__C__labels__axis_0_tick_label_15">
+      <text style="font-size: 8px; font-family: 'Arial'; text-anchor: end" x="115.544" y="538.341153" transform="rotate(-0 115.544 538.341153)">CRSsNP - asthma</text>
+     </g>
+    <g id="sem__C__labels__axis_0_text_4">
+    <text style="font-weight: 700; font-size: 12px; font-family: 'Arial'; text-anchor: start" x="93.680504" y="333.79866" transform="rotate(-0 93.680504 333.79866)">C</text>
+   </g>
+   <g id="sem__C__labels__axis_0_title_left">
+    <text style="font-weight: 700; font-size: 10.5px; font-family: 'Arial'; text-anchor: start; fill: #243447" x="122.544" y="339.140619" transform="rotate(-0 122.544 339.140619)">Asthma context</text>
+   </g>
+   </g><g id="panel_C_legend"/><g id="panel_C_annotations"><g id="sem__C__annotations__axis_0_text_0">
+    <text style="font-weight: 700; font-size: 7.5px; font-family: 'Arial'; text-anchor: end; fill: #b2182b" x="477.925795" y="377.124494" transform="rotate(-0 477.925795 377.124494)">FDR</text>
+   </g>
+   <g id="sem__C__annotations__axis_0_text_1">
+    <text style="font-weight: 700; font-size: 7.5px; font-family: 'Arial'; text-anchor: end; fill: #b2182b" x="477.925795" y="417.185861" transform="rotate(-0 477.925795 417.185861)">FDR</text>
+   </g>
+   <g id="sem__C__annotations__axis_0_text_2">
+    <text style="font-weight: 700; font-size: 7.5px; font-family: 'Arial'; text-anchor: end; fill: #b2182b" x="477.925795" y="497.308594" transform="rotate(-0 477.925795 497.308594)">FDR</text>
+   </g>
+   <g id="sem__C__annotations__axis_0_text_3">
+    <text style="font-weight: 700; font-size: 7.5px; font-family: 'Arial'; text-anchor: end; fill: #b2182b" x="477.925795" y="537.369961" transform="rotate(-0 477.925795 537.369961)">FDR</text>
+   </g>
+   </g></g><g id="panel_D"><g id="panel_D_axis"><g id="sem__D__axis__axis_0_guide_1">
+      <path d="M 686.043891 563.472  L 686.043891 347.140619  " clip-path="url(#p14b031f8b1)" style="fill: none; stroke: #dce3e8; stroke-width: 0.6; stroke-linecap: square"/>
+     </g>
+     <g id="sem__D__axis__axis_0_guide_14">
+      <g>
+       <use xlink:href="#m3b8f5aa6ca" x="686.043891" y="563.472" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="sem__D__axis__axis_0_guide_2">
+      <path d="M 764.819808 563.472  L 764.819808 347.140619  " clip-path="url(#p14b031f8b1)" style="fill: none; stroke: #dce3e8; stroke-width: 0.6; stroke-linecap: square"/>
+     </g>
+     <g id="sem__D__axis__axis_0_guide_16">
+      <g>
+       <use xlink:href="#m3b8f5aa6ca" x="764.819808" y="563.472" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="sem__D__axis__axis_0_guide_3">
+      <path d="M 843.595725 563.472  L 843.595725 347.140619  " clip-path="url(#p14b031f8b1)" style="fill: none; stroke: #dce3e8; stroke-width: 0.6; stroke-linecap: square"/>
+     </g>
+     <g id="sem__D__axis__axis_0_guide_18">
+      <g>
+       <use xlink:href="#m3b8f5aa6ca" x="843.595725" y="563.472" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="sem__D__axis__axis_0_guide_4">
+      <path d="M 922.371643 563.472  L 922.371643 347.140619  " clip-path="url(#p14b031f8b1)" style="fill: none; stroke: #dce3e8; stroke-width: 0.6; stroke-linecap: square"/>
+     </g>
+     <g id="sem__D__axis__axis_0_guide_20">
+      <g>
+       <use xlink:href="#m3b8f5aa6ca" x="922.371643" y="563.472" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="sem__D__axis__axis_0_guide_5">
+      <path d="M 1001.14756 563.472  L 1001.14756 347.140619  " clip-path="url(#p14b031f8b1)" style="fill: none; stroke: #dce3e8; stroke-width: 0.6; stroke-linecap: square"/>
+     </g>
+     <g id="sem__D__axis__axis_0_guide_22">
+      <g>
+       <use xlink:href="#m3b8f5aa6ca" x="1001.14756" y="563.472" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="sem__D__axis__axis_0_guide_26">
+      <g>
+       <use xlink:href="#m1df99ea49f" x="678.166299" y="375.183576" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="sem__D__axis__axis_0_guide_28">
+      <g>
+       <use xlink:href="#m1df99ea49f" x="678.166299" y="415.244943" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="sem__D__axis__axis_0_guide_30">
+      <g>
+       <use xlink:href="#m1df99ea49f" x="678.166299" y="455.30631" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="sem__D__axis__axis_0_guide_32">
+      <g>
+       <use xlink:href="#m1df99ea49f" x="678.166299" y="495.367676" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="sem__D__axis__axis_0_guide_34">
+      <g>
+       <use xlink:href="#m1df99ea49f" x="678.166299" y="535.429043" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="sem__D__axis__axis_0_spine_left">
+    <path d="M 678.166299 563.472  L 678.166299 347.140619  " style="fill: none; stroke: #000000; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="sem__D__axis__axis_0_spine_bottom">
+    <path d="M 678.166299 563.472  L 1038.96 563.472  " style="fill: none; stroke: #000000; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   </g><g id="panel_D_data"><g id="sem__D__data__axis_0_patch_0">
+    <path d="M 678.166299 392.409964  L 1038.96 392.409964  L 1038.96 357.957188  L 678.166299 357.957188  z " clip-path="url(#p14b031f8b1)" style="fill: #f5f8fa; stroke: #f5f8fa; stroke-linejoin: miter"/>
+   </g>
+   <g id="sem__D__data__axis_0_patch_1">
+    <path d="M 678.166299 472.532697  L 1038.96 472.532697  L 1038.96 438.079922  L 678.166299 438.079922  z " clip-path="url(#p14b031f8b1)" style="fill: #f5f8fa; stroke: #f5f8fa; stroke-linejoin: miter"/>
+   </g>
+   <g id="sem__D__data__axis_0_patch_2">
+    <path d="M 678.166299 552.655431  L 1038.96 552.655431  L 1038.96 518.202656  L 678.166299 518.202656  z " clip-path="url(#p14b031f8b1)" style="fill: #f5f8fa; stroke: #f5f8fa; stroke-linejoin: miter"/>
+   </g>
+   <g id="sem__D__data__axis_0_line_0">
+    <path d="M 843.595725 563.472  L 843.595725 347.140619  " clip-path="url(#p14b031f8b1)" style="fill: none; stroke-dasharray: 2.7,1.8; stroke-dashoffset: 0; stroke: #5e6b73; stroke-width: 0.9"/>
+   </g>
+   <g id="sem__D__data__axis_0_collection_0">
+    <path d="M 730.103261 375.183576  L 779.0042 375.183576  " clip-path="url(#p14b031f8b1)" style="fill: none; stroke: #b2182b; stroke-width: 1.5"/>
+   </g>
+   <g id="sem__D__data__axis_0_collection_2">
+    <path d="M 748.130342 415.244943  L 799.366199 415.244943  " clip-path="url(#p14b031f8b1)" style="fill: none; stroke: #d95f0e; stroke-width: 1.5"/>
+   </g>
+   <g id="sem__D__data__axis_0_collection_4">
+    <path d="M 893.758654 455.30631  L 973.073398 455.30631  " clip-path="url(#p14b031f8b1)" style="fill: none; stroke: #b2182b; stroke-width: 1.5"/>
+   </g>
+   <g id="sem__D__data__axis_0_collection_6">
+    <path d="M 686.043891 495.367676  L 755.297375 495.367676  " clip-path="url(#p14b031f8b1)" style="fill: none; stroke: #b2182b; stroke-width: 1.5"/>
+   </g>
+   <g id="sem__D__data__axis_0_collection_8">
+    <path d="M 686.043891 535.429043  L 761.315855 535.429043  " clip-path="url(#p14b031f8b1)" style="fill: none; stroke: #d95f0e; stroke-width: 1.5"/>
+   </g>
+   <g id="sem__D__data__axis_0_collection_1">
+    <defs>
+     <path id="m2d85df341d" d="M 0 3.24037  C 0.859356 3.24037 1.683631 2.898944 2.291288 2.291288  C 2.898944 1.683631 3.24037 0.859356 3.24037 0  C 3.24037 -0.859356 2.898944 -1.683631 2.291288 -2.291288  C 1.683631 -2.898944 0.859356 -3.24037 0 -3.24037  C -0.859356 -3.24037 -1.683631 -2.898944 -2.291288 -2.291288  C -2.898944 -1.683631 -3.24037 -0.859356 -3.24037 0  C -3.24037 0.859356 -2.898944 1.683631 -2.291288 2.291288  C -1.683631 2.898944 -0.859356 3.24037 0 3.24037  z " style="stroke: #ffffff; stroke-width: 0.5"/>
+    </defs>
+    <g clip-path="url(#p14b031f8b1)">
+     <use xlink:href="#m2d85df341d" x="753.906665" y="375.183576" style="fill: #b2182b; stroke: #ffffff; stroke-width: 0.5"/>
+    </g>
+   </g>
+   <g id="sem__D__data__axis_0_collection_3">
+    <defs>
+     <path id="m7eaa6aec25" d="M 0 3.24037  C 0.859356 3.24037 1.683631 2.898944 2.291288 2.291288  C 2.898944 1.683631 3.24037 0.859356 3.24037 0  C 3.24037 -0.859356 2.898944 -1.683631 2.291288 -2.291288  C 1.683631 -2.898944 0.859356 -3.24037 0 -3.24037  C -0.859356 -3.24037 -1.683631 -2.898944 -2.291288 -2.291288  C -2.898944 -1.683631 -3.24037 -0.859356 -3.24037 0  C -3.24037 0.859356 -2.898944 1.683631 -2.291288 2.291288  C -1.683631 2.898944 -0.859356 3.24037 0 3.24037  z " style="stroke: #ffffff; stroke-width: 0.5"/>
+    </defs>
+    <g clip-path="url(#p14b031f8b1)">
+     <use xlink:href="#m7eaa6aec25" x="773.320045" y="415.244943" style="fill: #d95f0e; stroke: #ffffff; stroke-width: 0.5"/>
+    </g>
+   </g>
+   <g id="sem__D__data__axis_0_collection_5">
+    <g clip-path="url(#p14b031f8b1)">
+     <use xlink:href="#m2d85df341d" x="932.637563" y="455.30631" style="fill: #b2182b; stroke: #ffffff; stroke-width: 0.5"/>
+    </g>
+   </g>
+   <g id="sem__D__data__axis_0_collection_7">
+    <defs>
+     <path id="mb199b7a9e1" d="M -3.24037 3.24037  L 3.24037 3.24037  L 3.24037 -3.24037  L -3.24037 -3.24037  z " style="stroke: #ffffff; stroke-width: 0.5"/>
+    </defs>
+    <g clip-path="url(#p14b031f8b1)">
+     <use xlink:href="#mb199b7a9e1" x="714.178237" y="495.367676" style="fill: #b2182b; stroke: #ffffff; stroke-width: 0.5"/>
+    </g>
+   </g>
+   <g id="sem__D__data__axis_0_collection_9">
+    <defs>
+     <path id="m35ab089fab" d="M -3.24037 3.24037  L 3.24037 3.24037  L 3.24037 -3.24037  L -3.24037 -3.24037  z " style="stroke: #ffffff; stroke-width: 0.5"/>
+    </defs>
+    <g clip-path="url(#p14b031f8b1)">
+     <use xlink:href="#m35ab089fab" x="720.449273" y="535.429043" style="fill: #d95f0e; stroke: #ffffff; stroke-width: 0.5"/>
+    </g>
+   </g>
+   </g><g id="panel_D_labels"><g id="sem__D__labels__axis_0_tick_label_1">
+      <text style="font-size: 8px; font-family: 'Arial'; text-anchor: middle" x="686.043891" y="576.296219" transform="rotate(-0 686.043891 576.296219)">−1.0</text>
+     </g>
+    <g id="sem__D__labels__axis_0_tick_label_2">
+      <text style="font-size: 8px; font-family: 'Arial'; text-anchor: middle" x="764.819808" y="576.296219" transform="rotate(-0 764.819808 576.296219)">−0.5</text>
+     </g>
+    <g id="sem__D__labels__axis_0_tick_label_3">
+      <text style="font-size: 8px; font-family: 'Arial'; text-anchor: middle" x="843.595725" y="576.296219" transform="rotate(-0 843.595725 576.296219)">0.0</text>
+     </g>
+    <g id="sem__D__labels__axis_0_tick_label_4">
+      <text style="font-size: 8px; font-family: 'Arial'; text-anchor: middle" x="922.371643" y="576.296219" transform="rotate(-0 922.371643 576.296219)">0.5</text>
+     </g>
+    <g id="sem__D__labels__axis_0_tick_label_5">
+      <text style="font-size: 8px; font-family: 'Arial'; text-anchor: middle" x="1001.14756" y="576.296219" transform="rotate(-0 1001.14756 576.296219)">1.0</text>
+     </g>
+    <g id="sem__D__labels__axis_0_x_label">
+     <text style="font-size: 9px; font-family: 'Arial'; text-anchor: middle" x="858.56315" y="588.532059" transform="rotate(-0 858.56315 588.532059)">Local genetic correlation (rho), 95% CI</text>
+    </g>
+   <g id="sem__D__labels__axis_0_tick_label_7">
+      <text style="font-size: 8px; font-family: 'Arial'" transform="translate(618.720049 374.041974)">CD - CRSwNP</text>
+      <text style="font-size: 8px; font-family: 'Arial'" transform="translate(595.563799 382.749006)">chr5:130.6–132.6 Mb</text>
+     </g>
+    <g id="sem__D__labels__axis_0_tick_label_8">
+      <text style="font-size: 8px; font-family: 'Arial'" transform="translate(616.938799 414.103341)">IBD - CRSwNP</text>
+      <text style="font-size: 8px; font-family: 'Arial'" transform="translate(595.563799 422.810373)">chr5:130.6–132.6 Mb</text>
+     </g>
+    <g id="sem__D__labels__axis_0_tick_label_9">
+      <text style="font-size: 8px; font-family: 'Arial'" transform="translate(618.720049 454.164708)">CD - CRSwNP</text>
+      <text style="font-size: 8px; font-family: 'Arial'" transform="translate(613.358799 462.871739)">chr9:4.6–5.4 Mb</text>
+     </g>
+    <g id="sem__D__labels__axis_0_tick_label_10">
+      <text style="font-size: 8px; font-family: 'Arial'" transform="translate(618.720049 494.226075)">CD - CRSwNP</text>
+      <text style="font-size: 8px; font-family: 'Arial'" transform="translate(600.012549 502.933106)">chr10:64.1–65.4 Mb</text>
+     </g>
+    <g id="sem__D__labels__axis_0_tick_label_11">
+      <text style="font-size: 8px; font-family: 'Arial'" transform="translate(616.938799 534.287442)">IBD - CRSwNP</text>
+      <text style="font-size: 8px; font-family: 'Arial'" transform="translate(600.012549 542.994473)">chr10:64.1–65.4 Mb</text>
+     </g>
+    <g id="sem__D__labels__axis_0_text_5">
+    <text style="font-weight: 700; font-size: 12px; font-family: 'Arial'; text-anchor: start" x="649.302803" y="333.79866" transform="rotate(-0 649.302803 333.79866)">D</text>
+   </g>
+   <g id="sem__D__labels__axis_0_title_left">
+    <text style="font-weight: 700; font-size: 10.5px; font-family: 'Arial'; text-anchor: start; fill: #243447" x="678.166299" y="339.140619" transform="rotate(-0 678.166299 339.140619)">Genome-wide-family FDR LAVA signals</text>
+   </g>
+  </g><g id="panel_D_legend"/><g id="panel_D_annotations"><g id="sem__D__annotations__axis_0_text_0">
+    <text style="font-size: 7px; font-family: 'Arial'; text-anchor: start; fill: #b2182b" x="1005.874115" y="376.995099" transform="rotate(-0 1005.874115 376.995099)">q=9.82e-07</text>
+   </g>
+   <g id="sem__D__annotations__axis_0_text_1">
+    <text style="font-size: 7px; font-family: 'Arial'; text-anchor: start; fill: #d95f0e" x="1005.874115" y="417.056466" transform="rotate(-0 1005.874115 417.056466)">q=0.000709</text>
+   </g>
+   <g id="sem__D__annotations__axis_0_text_2">
+    <text style="font-size: 7px; font-family: 'Arial'; text-anchor: start; fill: #b2182b" x="1005.874115" y="457.117833" transform="rotate(-0 1005.874115 457.117833)">q=0.0126</text>
+   </g>
+   <g id="sem__D__annotations__axis_0_text_3">
+    <text style="font-size: 7px; font-family: 'Arial'; text-anchor: start; fill: #b2182b" x="1005.874115" y="497.1792" transform="rotate(-0 1005.874115 497.1792)">q=0.000681 †</text>
+   </g>
+   <g id="sem__D__annotations__axis_0_text_4">
+    <text style="font-size: 7px; font-family: 'Arial'; text-anchor: start; fill: #d95f0e" x="1005.874115" y="537.240567" transform="rotate(-0 1005.874115 537.240567)">q=0.000681 †</text>
+   </g>
+   </g></g></svg>

@@ -1,0 +1,5 @@
+method	comparison	active_pass	active_total	comparator_pass	comparator_total	odds_ratio	p_value	inference
+fry_self_contained_rotation	active_CD_vs_uninflamed_CD	1	102	0	75	Inf	1	Primary recurrence estimand using sample-level rotations; tests remain correlated, so the paired size-matched resampling analysis is the activity-specificity check.
+camera_competitive_intergene_correlation_estimated	active_CD_vs_uninflamed_CD	0	102	0	75	0	1	Competitive sensitivity analysis asking whether each signature is more shifted than the transcriptome-wide background; it is not counted as an independent replication.
+legacy_fgsea_gene_permutation	active_CD_vs_uninflamed_CD	30	101	0	8	Inf	0.103588314839022	Historical screen retained for audit only; gene permutation does not model intergene correlation and small uninflamed immune sets were excluded.
+fry_size_matched_active_resampling_paired	active_CD_subsets_vs_uninflamed_CD_same_test_units	1	74	0	74	NA	1	Median across 1000 fixed size-matched draws; 0.000 of exact paired comparisons had p<0.05.

@@ -1,0 +1,202 @@
+{
+  "manuscript": "F:\\DATA\\TCGA_SC_ST_PROJECT\\IBD_CRS_QDP\\MANUSCRIPT_DRAFT.md",
+  "section_word_counts": {
+    "Abstract": 327,
+    "Background": 258,
+    "Methods": 2080,
+    "Results": 2501,
+    "Discussion": 1103,
+    "Conclusions": 149,
+    "List of abbreviations": 97,
+    "Declarations": 333,
+    "Additional files": 145,
+    "References": 1464
+  },
+  "scientific_main_word_count": 6091,
+  "scientific_main_near_5900": true,
+  "abstract_within_350_words": true,
+  "reference_count": 43,
+  "reference_count_is_43": true,
+  "reference_numbers_contiguous": true,
+  "citation_first_appearance": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43
+  ],
+  "citations_strict_first_appearance": true,
+  "uncited_reference_numbers": [],
+  "legend_titles": [
+    {
+      "title": "Figure 1. Study design and evidence hierarchy",
+      "word_count": 5
+    },
+    {
+      "title": "Figure 2. Global and formal local genetic correlations",
+      "word_count": 6
+    },
+    {
+      "title": "Figure 3. Subtype, source, and asthma context",
+      "word_count": 5
+    },
+    {
+      "title": "Figure 4. Candidate local colocalization intervals",
+      "word_count": 4
+    },
+    {
+      "title": "Figure 5. Intestinal evidence and complete interval context",
+      "word_count": 6
+    },
+    {
+      "title": "Figure 6. Dataset dependence and correlation-aware transcriptomic robustness",
+      "word_count": 7
+    },
+    {
+      "title": "Graphical abstract. Boundaries of IBD–CRS genomic sharing",
+      "word_count": 5
+    },
+    {
+      "title": "Supplementary Figure 1. SNP-heritability reliability audit",
+      "word_count": 4
+    },
+    {
+      "title": "Supplementary Figure 2. Colocalization prior robustness",
+      "word_count": 3
+    },
+    {
+      "title": "Supplementary Figure 3. Formal local genetic correlation",
+      "word_count": 4
+    },
+    {
+      "title": "Supplementary Figure 4. Nasal bulk differential-expression landscapes",
+      "word_count": 5
+    },
+    {
+      "title": "Supplementary Figure 5. Nasal single-cell localization",
+      "word_count": 4
+    }
+  ],
+  "legend_sections": [
+    {
+      "title": "Figure 1. Study design and evidence hierarchy",
+      "word_count": 267
+    },
+    {
+      "title": "Figure 2. Global and formal local genetic correlations",
+      "word_count": 236
+    },
+    {
+      "title": "Figure 3. Subtype, source, and asthma context",
+      "word_count": 256
+    },
+    {
+      "title": "Figure 4. Candidate local colocalization intervals",
+      "word_count": 105
+    },
+    {
+      "title": "Figure 5. Intestinal evidence and complete interval context",
+      "word_count": 148
+    },
+    {
+      "title": "Figure 6. Dataset dependence and correlation-aware transcriptomic robustness",
+      "word_count": 237
+    },
+    {
+      "title": "Graphical abstract. Boundaries of IBD–CRS genomic sharing",
+      "word_count": 166
+    },
+    {
+      "title": "Supplementary Figure 1. SNP-heritability reliability audit",
+      "word_count": 71
+    },
+    {
+      "title": "Supplementary Figure 2. Colocalization prior robustness",
+      "word_count": 82
+    },
+    {
+      "title": "Supplementary Figure 3. Formal local genetic correlation",
+      "word_count": 280
+    },
+    {
+      "title": "Supplementary Figure 4. Nasal bulk differential-expression landscapes",
+      "word_count": 98
+    },
+    {
+      "title": "Supplementary Figure 5. Nasal single-cell localization",
+      "word_count": 168
+    }
+  ],
+  "all_legend_titles_within_15_words": true,
+  "all_legend_bodies_within_300_words": true,
+  "main_figure_numbers": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "main_figures_are_exactly_1_to_6": true,
+  "supplementary_figure_numbers": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "supplementary_figures_are_exactly_1_to_5": true,
+  "boundary_phrases": {
+    "abstract_method_contraction": true,
+    "positive_concentration": true,
+    "single_cell_sensitivity": true,
+    "candidate_positive_family": true,
+    "smad3_positive_highlight": true,
+    "overlap_and_asthma_boundary": true,
+    "relaxed_full_comparison": true,
+    "psoriasis_asymmetry": true,
+    "no_main_figure_7": true
+  },
+  "boundary_phrases_complete": true,
+  "boundary_focused_title": true,
+  "internal_label_hits": [],
+  "overall_pass": true
+}

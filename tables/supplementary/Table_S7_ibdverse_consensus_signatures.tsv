@@ -1,0 +1,9 @@
+signature_name	ibd_state	intended_contrast	broad_compartment	signature_direction	expected_nasal_direction	n_genes	median_abs_ibd_log2fc	n_frozen_locus_genes	frozen_locus_genes	fgsea_testable
+inflamed_CD__epithelial__down	inflamed_CD	CD_inflamed_vs_Healthy	epithelial	down	negative	118	0.325056249913276	0		True
+inflamed_CD__epithelial__up	inflamed_CD	CD_inflamed_vs_Healthy	epithelial	up	positive	132	0.355368706975621	0		True
+inflamed_CD__immune__down	inflamed_CD	CD_inflamed_vs_Healthy	immune	down	negative	92	0.333043854318671	0		True
+inflamed_CD__immune__up	inflamed_CD	CD_inflamed_vs_Healthy	immune	up	positive	75	0.368679540846888	0		True
+uninflamed_CD__epithelial__down	uninflamed_CD	CD_uninflamed_vs_Healthy	epithelial	down	negative	32	0.313299366257029	0		True
+uninflamed_CD__epithelial__up	uninflamed_CD	CD_uninflamed_vs_Healthy	epithelial	up	positive	16	0.372269151344808	0		True
+uninflamed_CD__immune__down	uninflamed_CD	CD_uninflamed_vs_Healthy	immune	down	negative	7	0.343639088883618	0		False
+uninflamed_CD__immune__up	uninflamed_CD	CD_uninflamed_vs_Healthy	immune	up	positive	5	0.294574221637964	0		False

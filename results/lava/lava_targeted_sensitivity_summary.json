@@ -1,0 +1,109 @@
+{
+  "analysis_scope": "Selected sensitivity analyses only: five genome-wide-discovery significant rows and ten candidate-targeted secondary-family rows.",
+  "total_rows": 15,
+  "candidate_targeted_rows": 10,
+  "candidate_primary_rho_positive": 10,
+  "candidate_primary_bh_significant": 6,
+  "candidate_primary_sign_test_two_sided_naive_10_rows": 0.001953125,
+  "overlap_bivariate_completed": 15,
+  "overlap_all_direction_concordant": true,
+  "overlap_max_absolute_rho_change": 0.04458259999999999,
+  "asthma_conditioned_completed": 13,
+  "asthma_conditioned_unavailable_or_unstable": 2,
+  "asthma_conditioned_unavailable_rows": [
+    {
+      "pair_id": "IBD__CRSWNP_META",
+      "locus": 2070,
+      "interpretation": "Conditional estimate unavailable or unstable"
+    },
+    {
+      "pair_id": "UC__CRSWNP_META",
+      "locus": 2070,
+      "interpretation": "Conditional estimate unavailable or unstable"
+    }
+  ],
+  "asthma_conditioned_candidate_fdr_significant": 0,
+  "asthma_conditioned_discovery_selected_fdr_significant": 3,
+  "asthma_conditioning_contrast": [
+    {
+      "evidence_family": "Candidate-targeted",
+      "region": "SMAD3 candidate block",
+      "phenotype_pair": "UC\u2013CRSwNP",
+      "primary_rho": 0.633619,
+      "asthma_conditioned_partial_rho": 0.0432743,
+      "abs_rho_change_pct_vs_primary": -93.170296,
+      "conditional_q": 0.973059,
+      "conditional_fdr_retained": false
+    },
+    {
+      "evidence_family": "Candidate-targeted",
+      "region": "SMAD3 candidate block",
+      "phenotype_pair": "IBD\u2013CRSwNP",
+      "primary_rho": 0.787484,
+      "asthma_conditioned_partial_rho": 0.303309,
+      "abs_rho_change_pct_vs_primary": -61.483789,
+      "conditional_q": 0.873801333333333,
+      "conditional_fdr_retained": false
+    },
+    {
+      "evidence_family": "Candidate-targeted",
+      "region": "SMAD3 candidate block",
+      "phenotype_pair": "CD\u2013CRSwNP",
+      "primary_rho": 0.747343,
+      "asthma_conditioned_partial_rho": 0.453122,
+      "abs_rho_change_pct_vs_primary": -39.368938,
+      "conditional_q": 0.809024,
+      "conditional_fdr_retained": false
+    },
+    {
+      "evidence_family": "Genome-wide discovery",
+      "region": "chr10 discovery block",
+      "phenotype_pair": "CD\u2013CRSwNP",
+      "primary_rho": -0.821428,
+      "asthma_conditioned_partial_rho": -0.812363,
+      "abs_rho_change_pct_vs_primary": -1.103566,
+      "conditional_q": 0.008832375,
+      "conditional_fdr_retained": true
+    },
+    {
+      "evidence_family": "Genome-wide discovery",
+      "region": "chr10 discovery block",
+      "phenotype_pair": "IBD\u2013CRSwNP",
+      "primary_rho": -0.781625,
+      "asthma_conditioned_partial_rho": -0.886116,
+      "abs_rho_change_pct_vs_primary": 13.368431,
+      "conditional_q": 0.004233225,
+      "conditional_fdr_retained": true
+    }
+  ],
+  "smad3_block": [
+    {
+      "pair_id": "CD__CRSWNP_META",
+      "primary_rho": 0.747343,
+      "targeted_q": 0.00371419,
+      "overlap_rho": 0.713632,
+      "asthma_conditioned_pcor": 0.453122,
+      "asthma_conditioned_p": 0.452202,
+      "asthma_conditioned_q_within_candidate_family": 0.809024
+    },
+    {
+      "pair_id": "IBD__CRSWNP_META",
+      "primary_rho": 0.787484,
+      "targeted_q": 0.00198631,
+      "overlap_rho": 0.756604,
+      "asthma_conditioned_pcor": 0.303309,
+      "asthma_conditioned_p": 0.655351,
+      "asthma_conditioned_q_within_candidate_family": 0.873801333333333
+    },
+    {
+      "pair_id": "UC__CRSWNP_META",
+      "primary_rho": 0.633619,
+      "targeted_q": 0.0335065,
+      "overlap_rho": 0.598598,
+      "asthma_conditioned_pcor": 0.0432743,
+      "asthma_conditioned_p": 0.954243,
+      "asthma_conditioned_q_within_candidate_family": 0.973059
+    }
+  ],
+  "claim_boundary": "The candidate-targeted family was selected before LAVA was added but from the same GWAS resources. Results are secondary, selected, and not preregistered or independent confirmation. Asthma-conditioned partial correlations do not condition on all atopic traits."
+}

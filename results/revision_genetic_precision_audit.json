@@ -1,0 +1,42 @@
+{
+  "generated_at_utc": "2026-07-27T01:04:44.873995+00:00",
+  "project_root": "F:\\DATA\\TCGA_SC_ST_PROJECT\\IBD_CRS_QDP",
+  "global_precision": {
+    "n_core_pairs": 6,
+    "mde80_range": [
+      0.13951894386202582,
+      0.19863239196420948
+    ]
+  },
+  "interval_genes": {
+    "n_rows": 111,
+    "n_intervals": 4,
+    "contains_cdh1_chr16": true
+  },
+  "zfp90_egene_audit": {
+    "n_groups": 1,
+    "n_supported_rows": 113,
+    "all_exact_symbol_match": true
+  },
+  "table3": {
+    "n_loci": 4,
+    "sh2b3_matched_comparator": "broad_CRS_FinnGen",
+    "sh2b3_matched_asthma_pp4": "0.0016201359999715"
+  },
+  "ukb_local_validation": {
+    "n_ukb_interval_exposure_tests": 12,
+    "n_strong_ukb_tests": 0,
+    "ukb_validation_status": "fully_null_for_strong_single_causal_colocalization",
+    "interpretation": "The UKB broad-CRS check is source-directional validation, not an independent replication of the FinnGen/UKB CRSwNP meta-analysis; no strong UKB local colocalization was observed."
+  },
+  "limitations": {
+    "local_method": "Single-causal-variant approximate Bayes factor colocalization on sparse HapMap3-overlap windows.",
+    "unavailable_extensions": "No genotype-level LD reference was available locally for LAVA, conditional analysis, or SuSiE-based multi-signal colocalization."
+  },
+  "output_files": [
+    "tables/Table_S11_global_rg_precision.tsv",
+    "tables/Table_S12_full_interval_genes_grch37.tsv",
+    "results/revision_zfp90_egene_audit.tsv",
+    "tables/Table_3_integrated_robust_loci.tsv"
+  ]
+}

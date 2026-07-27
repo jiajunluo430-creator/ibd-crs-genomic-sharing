@@ -1,0 +1,6 @@
+evidence_family	region	phenotype_pair	primary_rho	overlap_adjusted_rho	asthma_conditioned_partial_rho	abs_rho_change_pct_vs_primary	conditional_q	conditional_fdr_retained
+Candidate-targeted	SMAD3 candidate block	UC–CRSwNP	0.633619	0.598598	0.0432743	-93.170296	0.973059	FALSE
+Candidate-targeted	SMAD3 candidate block	IBD–CRSwNP	0.787484	0.756604	0.303309	-61.483789	0.873801333333333	FALSE
+Candidate-targeted	SMAD3 candidate block	CD–CRSwNP	0.747343	0.713632	0.453122	-39.368938	0.809024	FALSE
+Genome-wide discovery	chr10 discovery block	CD–CRSwNP	-0.821428	-0.835385	-0.812363	-1.103566	0.008832375	TRUE
+Genome-wide discovery	chr10 discovery block	IBD–CRSwNP	-0.781625	-0.794475	-0.886116	13.368431	0.004233225	TRUE

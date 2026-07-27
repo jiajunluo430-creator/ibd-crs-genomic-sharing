@@ -1,0 +1,5 @@
+modality	n_resamples	median_n_tests	median_n_pass	q025_n_pass	q975_n_pass	median_pass_fraction	q025_pass_fraction	q975_pass_fraction	proportion_resamples_with_any_pass	median_uninflamed_pass	proportion_exact_mcnemar_p_lt_0_05
+nasal_bulk	1000	16	1	0	2	0.0625	0	0.125	0.537	NA	NA
+nasal_single_cell_pseudobulk	1000	68	0	0	1	0	0	0.0131667852062589	0.031	NA	NA
+all_modalities	1000	84	1	0	2	0.0103092783505155	0	0.0303030303030303	0.548	NA	NA
+paired_active_vs_uninflamed	1000	74	1	0	2	0.0135135135135135	0	0.027027027027027	0.545	0	0
