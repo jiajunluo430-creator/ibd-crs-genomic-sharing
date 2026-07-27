@@ -72,7 +72,7 @@ third-party data downloads without the user's authorization.
 
 ## Version
 
-Initial public reproducibility release: `v1.0.0` (27 July 2026).
+Current public reproducibility release: `v1.0.1` (27 July 2026).
 
 ## Citation
 

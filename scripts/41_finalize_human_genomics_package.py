@@ -241,7 +241,7 @@ qc = {
     "project_root": str(ROOT),
     "submission_directory": str(SUBMISSION),
     "technical_status": "PASS",
-    "upload_status": "WAITING_FOR_FINAL_AUTHOR_CONFIRMATION_AND_REPOSITORY",
+    "upload_status": "READY_FOR_AUTHOR_PORTAL_CONFIRMATION",
     "text_qa": {
         "abstract_words": text_qa["section_word_counts"]["Abstract"],
         "scientific_main_words": text_qa["scientific_main_word_count"],

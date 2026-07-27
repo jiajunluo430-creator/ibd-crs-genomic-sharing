@@ -1,5 +1,13 @@
 # Release notes
 
+## v1.0.1 — 2026-07-27
+
+- Corrected the graphical-abstract provenance statement: the final asset is
+  fully code-drawn vector art with live text and no embedded raster image.
+- Recorded the public-repository and current submission-readiness state.
+- No scientific result, figure, table, analysis input, or claim boundary
+  changed from v1.0.0.
+
 ## v1.0.0 — 2026-07-27
 
 - Added the bounded IBD/CD/UC × broad-CRS/CRSwNP analysis workflow.
