@@ -1,5 +1,11 @@
 # Release notes
 
+## v1.1.0 — 2026-12-02
+
+Adds the analysis code for the revised Human Genomics manuscript, including the overlap-adjusted local correlations, asthma conditioning, regional colocalization, LD diagnostics, matched-background comparisons and liability-scale heritability estimates.
+
+The `revision/` directory includes the runner, fixed regional boundaries, cached public variant annotations and reproduction instructions. Original submission materials remain available under tag v1.0.1. The existing license notice applies.
+
 ## v1.0.1 — 2026-07-27
 
 - Corrected the graphical-abstract provenance statement: the final asset is

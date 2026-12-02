@@ -1,6 +1,6 @@
 # Data availability
 
-Raw data are not redistributed in this repository.
+Raw data are not redistributed in this repository. The [revision instructions](revision/README.md) list the additional reference resources and the inputs required to reproduce the revised analyses.
 
 ## GWAS resources
 
